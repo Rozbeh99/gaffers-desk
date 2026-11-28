@@ -14,14 +14,14 @@
   12
  ],
  "team": {
-  "total": 626,
-  "rank": 3451274,
-  "percentile": 100,
-  "managers": 11342216,
-  "bench": 45,
+  "total": 643,
+  "rank": 3044393,
+  "percentile": 25,
+  "managers": 11343999,
+  "bench": 46,
   "hits": 0,
   "best": 95,
-  "avgTotal": 601,
+  "avgTotal": 609,
   "byGw": [
    {
     "gw": 1,
@@ -234,22 +234,22 @@
    },
    {
     "gw": 12,
-    "points": 0,
-    "gross": 0,
+    "points": 17,
+    "gross": 17,
     "hit": 0,
     "transfers": 2,
-    "bench": 0,
-    "rank": 3451274,
-    "gwRank": 10925093,
+    "bench": 1,
+    "rank": 3044393,
+    "gwRank": 2700297,
     "value": 100.1,
     "bank": 2.6,
     "chip": null,
     "captain": "B.Fernandes",
     "captainPts": 4,
-    "avg": 3,
-    "best": 67,
+    "avg": 11,
+    "best": 102,
     "prov": true,
-    "rankDelta": -99762
+    "rankDelta": 307119
    }
   ]
  },
@@ -1210,9 +1210,9 @@
      "prov": false
     },
     "12": {
-     "p": 8,
-     "c": 8,
-     "b": 2,
+     "p": 7,
+     "c": 7,
+     "b": 1,
      "m": 76,
      "g": 1,
      "a": 0,
@@ -1226,9 +1226,9 @@
      "prov": true
     }
    },
-   "own": 56,
-   "counted": 56,
-   "bonus": 9,
+   "own": 55,
+   "counted": 55,
+   "bonus": 8,
    "mins": 1029,
    "goals": 5,
    "assists": 2,
