@@ -15,9 +15,9 @@
  ],
  "team": {
   "total": 643,
-  "rank": 3044393,
+  "rank": 3044391,
   "percentile": 25,
-  "managers": 11343999,
+  "managers": 11344503,
   "bench": 46,
   "hits": 0,
   "best": 95,
@@ -239,7 +239,7 @@
     "hit": 0,
     "transfers": 2,
     "bench": 1,
-    "rank": 3044393,
+    "rank": 3044391,
     "gwRank": 2700297,
     "value": 100.1,
     "bank": 2.6,
@@ -249,7 +249,7 @@
     "avg": 11,
     "best": 102,
     "prov": true,
-    "rankDelta": 307119
+    "rankDelta": 307121
    }
   ]
  },
