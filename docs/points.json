@@ -11,14 +11,15 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
  "team": {
-  "total": 690,
-  "rank": 2590248,
-  "percentile": 10,
-  "managers": 11356167,
-  "bench": 46,
+  "total": 699,
+  "rank": 2220634,
+  "percentile": 5,
+  "managers": 11361907,
+  "bench": 54,
   "hits": 0,
   "best": 95,
   "avgTotal": 644,
@@ -250,6 +251,25 @@
     "best": 115,
     "prov": false,
     "rankDelta": 307121
+   },
+   {
+    "gw": 13,
+    "points": 9,
+    "gross": 9,
+    "hit": 0,
+    "transfers": 1,
+    "bench": 8,
+    "rank": 2220634,
+    "gwRank": 219085,
+    "value": 100.4,
+    "bank": 0.8,
+    "chip": null,
+    "captain": "Haaland",
+    "captainPts": 0,
+    "avg": 0,
+    "best": 55,
+    "prov": true,
+    "rankDelta": 823757
    }
   ]
  },
@@ -452,6 +472,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 2,
+     "role": "xi",
+     "cap": true,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 81,
@@ -661,6 +697,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 63,
@@ -1015,6 +1067,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 58,
@@ -1224,6 +1292,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 55,
@@ -1433,6 +1517,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": true,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 51,
@@ -1642,6 +1742,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 53,
@@ -1851,6 +1967,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 41,
@@ -1932,6 +2064,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 31,
@@ -2013,6 +2161,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 24,
@@ -2190,6 +2354,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 21,
@@ -2399,6 +2579,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 40,
@@ -2619,6 +2815,55 @@
    "assists": 0,
    "cs": 2,
    "starts": 5
+  },
+  {
+   "id": 183,
+   "name": "Rudoni",
+   "full": "Jack Rudoni",
+   "club": "COV",
+   "pos": "MID",
+   "gws": {
+    "12": {
+     "p": 2,
+     "c": 2,
+     "b": 0,
+     "m": 62,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": false
+    },
+    "13": {
+     "p": 10,
+     "c": 10,
+     "b": 2,
+     "m": 90,
+     "g": 0,
+     "a": 1,
+     "cs": 1,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 12,
+   "counted": 12,
+   "bonus": 2,
+   "mins": 152,
+   "goals": 0,
+   "assists": 1,
+   "cs": 1,
+   "starts": 2
   },
   {
    "id": 41,
@@ -2915,16 +3160,32 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 8,
+     "c": 0,
+     "b": 0,
+     "m": 90,
+     "g": 0,
+     "a": 0,
+     "cs": 1,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
-   "own": 22,
+   "own": 30,
    "counted": 3,
    "bonus": 0,
-   "mins": 990,
+   "mins": 1080,
    "goals": 0,
    "assists": 1,
-   "cs": 0,
-   "starts": 11
+   "cs": 1,
+   "starts": 12
   },
   {
    "id": 423,
@@ -3062,45 +3323,28 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 2,
    "counted": 2,
    "bonus": 0,
    "mins": 90,
-   "goals": 0,
-   "assists": 0,
-   "cs": 0,
-   "starts": 1
-  },
-  {
-   "id": 183,
-   "name": "Rudoni",
-   "full": "Jack Rudoni",
-   "club": "COV",
-   "pos": "MID",
-   "gws": {
-    "12": {
-     "p": 2,
-     "c": 2,
-     "b": 0,
-     "m": 62,
-     "g": 0,
-     "a": 0,
-     "cs": 0,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": false
-    }
-   },
-   "own": 2,
-   "counted": 2,
-   "bonus": 0,
-   "mins": 62,
    "goals": 0,
    "assists": 0,
    "cs": 0,
@@ -3497,6 +3741,39 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 453,
+   "name": "Barnes",
+   "full": "Harvey Barnes",
+   "club": "NEW",
+   "pos": "MID",
+   "gws": {
+    "13": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 0,
