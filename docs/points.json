@@ -16,13 +16,13 @@
  ],
  "team": {
   "total": 750,
-  "rank": 1878104,
+  "rank": 1916213,
   "percentile": 5,
-  "managers": 11368682,
+  "managers": 11371924,
   "bench": 66,
   "hits": 0,
   "best": 95,
-  "avgTotal": 682,
+  "avgTotal": 683,
   "byGw": [
    {
     "gw": 1,
@@ -259,17 +259,17 @@
     "hit": 0,
     "transfers": 1,
     "bench": 20,
-    "rank": 1878104,
-    "gwRank": 339582,
+    "rank": 1916213,
+    "gwRank": 409658,
     "value": 100.4,
     "bank": 0.8,
     "chip": null,
     "captain": "Haaland",
     "captainPts": 8,
-    "avg": 38,
-    "best": 110,
+    "avg": 39,
+    "best": 111,
     "prov": true,
-    "rankDelta": 1166287
+    "rankDelta": 1128178
    }
   ]
  },
