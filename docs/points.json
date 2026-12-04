@@ -15,14 +15,14 @@
   13
  ],
  "team": {
-  "total": 750,
-  "rank": 1916213,
+  "total": 758,
+  "rank": 1751867,
   "percentile": 5,
-  "managers": 11371924,
+  "managers": 11374786,
   "bench": 66,
   "hits": 0,
   "best": 95,
-  "avgTotal": 683,
+  "avgTotal": 687,
   "byGw": [
    {
     "gw": 1,
@@ -266,9 +266,9 @@
     "chip": null,
     "captain": "Haaland",
     "captainPts": 8,
-    "avg": 39,
+    "avg": 43,
     "best": 111,
-    "prov": true,
+    "prov": false,
     "rankDelta": 1128178
    }
   ]
@@ -487,7 +487,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 89,
@@ -712,7 +712,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 65,
@@ -1082,7 +1082,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 58,
@@ -1307,7 +1307,7 @@
      "vice": true,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 52,
@@ -1532,7 +1532,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 57,
@@ -1757,7 +1757,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 55,
@@ -1982,7 +1982,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 50,
@@ -2079,7 +2079,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 33,
@@ -2176,7 +2176,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 25,
@@ -2401,7 +2401,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 42,
@@ -2594,7 +2594,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 21,
@@ -2837,7 +2837,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 15,
@@ -2886,7 +2886,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 12,
@@ -3208,7 +3208,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 30,
@@ -3371,7 +3371,7 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
-     "prov": true
+     "prov": false
     }
    },
    "own": 12,
