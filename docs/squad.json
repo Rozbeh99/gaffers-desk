@@ -1,7 +1,7 @@
 {
- "generated": "07 Dec 2026, 03:26 UTC",
- "gw": 14,
- "deadline": "2026-12-05T11:00:00Z",
+ "generated": "07 Dec 2026, 15:12 UTC",
+ "gw": 15,
+ "deadline": "2026-12-12T13:30:00Z",
  "budget": 100.0,
  "sellValue": 98.3,
  "marketValue": 98.9,
@@ -17,7 +17,7 @@
    "clubName": "Arsenal",
    "pos": "GK",
    "price": 6.2,
-   "sel": 42.8,
+   "sel": 42.7,
    "pts": 68,
    "ppg": 4.9,
    "starts": 14,
@@ -27,12 +27,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 14,
-     "opp": "TOT",
-     "ha": "A",
-     "fdr": 3
-    },
     {
      "gw": 15,
      "opp": "BOU",
@@ -56,6 +50,12 @@
      "opp": "FUL",
      "ha": "A",
      "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "IPS",
+     "ha": "H",
+     "fdr": 2
     }
    ]
   },
@@ -81,12 +81,6 @@
    "role": "bench",
    "fixtures": [
     {
-     "gw": 14,
-     "opp": "ARS",
-     "ha": "H",
-     "fdr": 4
-    },
-    {
      "gw": 15,
      "opp": "HUL",
      "ha": "A",
@@ -109,6 +103,12 @@
      "opp": "BHA",
      "ha": "H",
      "fdr": 4
+    },
+    {
+     "gw": 19,
+     "opp": "MCI",
+     "ha": "A",
+     "fdr": 5
     }
    ]
   },
@@ -123,7 +123,7 @@
    "clubName": "Arsenal",
    "pos": "DEF",
    "price": 5.7,
-   "sel": 42.1,
+   "sel": 42.0,
    "pts": 60,
    "ppg": 4.6,
    "starts": 12,
@@ -133,12 +133,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 14,
-     "opp": "TOT",
-     "ha": "A",
-     "fdr": 3
-    },
     {
      "gw": 15,
      "opp": "BOU",
@@ -162,6 +156,12 @@
      "opp": "FUL",
      "ha": "A",
      "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "IPS",
+     "ha": "H",
+     "fdr": 2
     }
    ]
   },
@@ -187,12 +187,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 14,
-     "opp": "CHE",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
      "gw": 15,
      "opp": "LEE",
      "ha": "H",
@@ -215,6 +209,12 @@
      "opp": "AVL",
      "ha": "A",
      "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "COV",
+     "ha": "H",
+     "fdr": 2
     }
    ]
   },
@@ -240,12 +240,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 14,
-     "opp": "BRE",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
      "gw": 15,
      "opp": "CHE",
      "ha": "H",
@@ -267,6 +261,12 @@
      "gw": 18,
      "opp": "EVE",
      "ha": "A",
+     "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "TOT",
+     "ha": "H",
      "fdr": 3
     }
    ]
@@ -293,12 +293,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 14,
-     "opp": "BOU",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
      "gw": 15,
      "opp": "TOT",
      "ha": "H",
@@ -320,6 +314,12 @@
      "gw": 18,
      "opp": "LEE",
      "ha": "H",
+     "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "SUN",
+     "ha": "A",
      "fdr": 3
     }
    ]
@@ -346,12 +346,6 @@
    "role": "bench",
    "fixtures": [
     {
-     "gw": 14,
-     "opp": "MUN",
-     "ha": "A",
-     "fdr": 3
-    },
-    {
      "gw": 15,
      "opp": "AVL",
      "ha": "H",
@@ -374,6 +368,12 @@
      "opp": "BRE",
      "ha": "H",
      "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "LIV",
+     "ha": "A",
+     "fdr": 4
     }
    ]
   },
@@ -388,7 +388,7 @@
    "clubName": "Man Utd",
    "pos": "MID",
    "price": 11.6,
-   "sel": 20.3,
+   "sel": 20.4,
    "pts": 68,
    "ppg": 5.2,
    "starts": 13,
@@ -398,12 +398,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 14,
-     "opp": "COV",
-     "ha": "H",
-     "fdr": 2
-    },
     {
      "gw": 15,
      "opp": "CRY",
@@ -427,6 +421,12 @@
      "opp": "SUN",
      "ha": "H",
      "fdr": 2
+    },
+    {
+     "gw": 19,
+     "opp": "BHA",
+     "ha": "A",
+     "fdr": 4
     }
    ]
   },
@@ -452,12 +452,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 14,
-     "opp": "CHE",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
      "gw": 15,
      "opp": "LEE",
      "ha": "H",
@@ -480,6 +474,12 @@
      "opp": "AVL",
      "ha": "A",
      "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "COV",
+     "ha": "H",
+     "fdr": 2
     }
    ]
   },
@@ -505,12 +505,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 14,
-     "opp": "BRE",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
      "gw": 15,
      "opp": "CHE",
      "ha": "H",
@@ -533,6 +527,12 @@
      "opp": "EVE",
      "ha": "A",
      "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "TOT",
+     "ha": "H",
+     "fdr": 3
     }
    ]
   },
@@ -547,7 +547,7 @@
    "clubName": "Crystal Palace",
    "pos": "MID",
    "price": 4.2,
-   "sel": 4.9,
+   "sel": 5.0,
    "pts": 5,
    "ppg": 1.0,
    "starts": 0,
@@ -557,12 +557,6 @@
    "news": "",
    "role": "bench",
    "fixtures": [
-    {
-     "gw": 14,
-     "opp": "AVL",
-     "ha": "A",
-     "fdr": 3
-    },
     {
      "gw": 15,
      "opp": "MUN",
@@ -586,6 +580,12 @@
      "opp": "BOU",
      "ha": "H",
      "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "BRE",
+     "ha": "A",
+     "fdr": 4
     }
    ]
   },
@@ -611,12 +611,6 @@
    "role": "bench",
    "fixtures": [
     {
-     "gw": 14,
-     "opp": "BOU",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
      "gw": 15,
      "opp": "TOT",
      "ha": "H",
@@ -638,6 +632,12 @@
      "gw": 18,
      "opp": "LEE",
      "ha": "H",
+     "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "SUN",
+     "ha": "A",
      "fdr": 3
     }
    ]
@@ -664,12 +664,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 14,
-     "opp": "BRE",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
      "gw": 15,
      "opp": "CHE",
      "ha": "H",
@@ -691,6 +685,12 @@
      "gw": 18,
      "opp": "EVE",
      "ha": "A",
+     "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "TOT",
+     "ha": "H",
      "fdr": 3
     }
    ]
@@ -717,12 +717,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 14,
-     "opp": "LIV",
-     "ha": "H",
-     "fdr": 4
-    },
-    {
      "gw": 15,
      "opp": "MCI",
      "ha": "A",
@@ -745,6 +739,12 @@
      "opp": "IPS",
      "ha": "A",
      "fdr": 2
+    },
+    {
+     "gw": 19,
+     "opp": "NEW",
+     "ha": "H",
+     "fdr": 3
     }
    ]
   },
@@ -759,7 +759,7 @@
    "clubName": "Leeds",
    "pos": "FWD",
    "price": 6.3,
-   "sel": 23.9,
+   "sel": 24.1,
    "pts": 70,
    "ppg": 5.0,
    "starts": 14,
@@ -769,12 +769,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 14,
-     "opp": "IPS",
-     "ha": "H",
-     "fdr": 2
-    },
     {
      "gw": 15,
      "opp": "LIV",
@@ -798,6 +792,12 @@
      "opp": "HUL",
      "ha": "A",
      "fdr": 2
+    },
+    {
+     "gw": 19,
+     "opp": "EVE",
+     "ha": "H",
+     "fdr": 3
     }
    ]
   }
