@@ -13,13 +13,14 @@
   11,
   12,
   13,
-  14
+  14,
+  15
  ],
  "team": {
   "total": 811,
   "rank": 1579475,
-  "percentile": 35,
-  "managers": 11405695,
+  "percentile": null,
+  "managers": 11408590,
   "bench": 97,
   "hits": 0,
   "best": 95,
@@ -290,6 +291,25 @@
     "best": 122,
     "prov": false,
     "rankDelta": 353738
+   },
+   {
+    "gw": 15,
+    "points": 0,
+    "gross": 0,
+    "hit": 0,
+    "transfers": 0,
+    "bench": 0,
+    "rank": 1579475,
+    "gwRank": null,
+    "value": 101.2,
+    "bank": 0.8,
+    "chip": null,
+    "captain": "Haaland",
+    "captainPts": 0,
+    "avg": 0,
+    "best": null,
+    "prov": true,
+    "rankDelta": -17000
    }
   ]
  },
@@ -524,6 +544,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 2,
+     "role": "xi",
+     "cap": true,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 95,
@@ -765,6 +801,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": true,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 68,
@@ -1006,6 +1058,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 68,
@@ -1247,6 +1315,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 60,
@@ -1633,6 +1717,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 56,
@@ -1874,6 +1974,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 70,
@@ -2115,6 +2231,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 52,
@@ -2228,6 +2360,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 35,
@@ -2341,6 +2489,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 27,
@@ -2582,6 +2746,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 45,
@@ -2791,6 +2971,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 29,
@@ -2969,6 +3165,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 20,
@@ -3018,6 +3230,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 17,
@@ -3453,6 +3681,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 31,
@@ -3632,6 +3876,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "15": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 21,
