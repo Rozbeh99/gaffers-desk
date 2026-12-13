@@ -17,14 +17,14 @@
   15
  ],
  "team": {
-  "total": 827,
-  "rank": 1910188,
-  "percentile": 80,
-  "managers": 11412136,
+  "total": 843,
+  "rank": 2541111,
+  "percentile": 90,
+  "managers": 11417807,
   "bench": 99,
   "hits": 0,
   "best": 95,
-  "avgTotal": 758,
+  "avgTotal": 785,
   "byGw": [
    {
     "gw": 1,
@@ -294,22 +294,22 @@
    },
    {
     "gw": 15,
-    "points": 16,
-    "gross": 16,
+    "points": 32,
+    "gross": 32,
     "hit": 0,
     "transfers": 0,
     "bench": 2,
-    "rank": 1910188,
-    "gwRank": 8807939,
+    "rank": 2541111,
+    "gwRank": 9660341,
     "value": 101.2,
     "bank": 0.8,
     "chip": null,
     "captain": "Haaland",
     "captainPts": 6,
-    "avg": 23,
-    "best": 102,
+    "avg": 50,
+    "best": 140,
     "prov": true,
-    "rankDelta": -347713
+    "rankDelta": -978636
    }
   ]
  },
@@ -803,10 +803,10 @@
      "prov": false
     },
     "15": {
-     "p": 0,
-     "c": 0,
-     "b": 0,
-     "m": 0,
+     "p": 3,
+     "c": 3,
+     "b": 1,
+     "m": 90,
      "g": 0,
      "a": 0,
      "cs": 0,
@@ -819,14 +819,14 @@
      "prov": true
     }
    },
-   "own": 68,
-   "counted": 72,
-   "bonus": 6,
-   "mins": 1170,
+   "own": 71,
+   "counted": 75,
+   "bonus": 7,
+   "mins": 1260,
    "goals": 5,
    "assists": 4,
    "cs": 0,
-   "starts": 13
+   "starts": 14
   },
   {
    "id": 1,
@@ -1060,10 +1060,10 @@
      "prov": false
     },
     "15": {
-     "p": 0,
-     "c": 0,
+     "p": 2,
+     "c": 2,
      "b": 0,
-     "m": 0,
+     "m": 90,
      "g": 0,
      "a": 0,
      "cs": 0,
@@ -1076,14 +1076,14 @@
      "prov": true
     }
    },
-   "own": 68,
-   "counted": 66,
+   "own": 70,
+   "counted": 68,
    "bonus": 6,
-   "mins": 1239,
+   "mins": 1329,
    "goals": 0,
    "assists": 0,
    "cs": 7,
-   "starts": 14
+   "starts": 15
   },
   {
    "id": 8,
@@ -1317,12 +1317,12 @@
      "prov": false
     },
     "15": {
-     "p": 0,
-     "c": 0,
+     "p": 5,
+     "c": 5,
      "b": 0,
-     "m": 0,
+     "m": 70,
      "g": 0,
-     "a": 0,
+     "a": 1,
      "cs": 0,
      "mult": 1,
      "role": "xi",
@@ -1333,14 +1333,14 @@
      "prov": true
     }
    },
-   "own": 60,
-   "counted": 60,
+   "own": 65,
+   "counted": 65,
    "bonus": 3,
-   "mins": 962,
+   "mins": 1032,
    "goals": 1,
-   "assists": 2,
+   "assists": 3,
    "cs": 6,
-   "starts": 12
+   "starts": 13
   },
   {
    "id": 165,
@@ -2362,10 +2362,10 @@
      "prov": false
     },
     "15": {
-     "p": 0,
-     "c": 0,
+     "p": 2,
+     "c": 2,
      "b": 0,
-     "m": 0,
+     "m": 71,
      "g": 0,
      "a": 0,
      "cs": 0,
@@ -2378,14 +2378,14 @@
      "prov": true
     }
    },
-   "own": 35,
-   "counted": 35,
+   "own": 37,
+   "counted": 37,
    "bonus": 8,
-   "mins": 501,
+   "mins": 572,
    "goals": 3,
    "assists": 1,
    "cs": 3,
-   "starts": 6
+   "starts": 7
   },
   {
    "id": 68,
@@ -2491,10 +2491,10 @@
      "prov": false
     },
     "15": {
-     "p": 0,
-     "c": 0,
+     "p": 2,
+     "c": 2,
      "b": 0,
-     "m": 0,
+     "m": 71,
      "g": 0,
      "a": 0,
      "cs": 0,
@@ -2507,14 +2507,14 @@
      "prov": true
     }
    },
-   "own": 27,
-   "counted": 27,
+   "own": 29,
+   "counted": 29,
    "bonus": 5,
-   "mins": 463,
+   "mins": 534,
    "goals": 1,
    "assists": 1,
    "cs": 2,
-   "starts": 5
+   "starts": 6
   },
   {
    "id": 290,
@@ -2772,6 +2772,87 @@
    "assists": 2,
    "cs": 6,
    "starts": 14
+  },
+  {
+   "id": 183,
+   "name": "Rudoni",
+   "full": "Jack Rudoni",
+   "club": "COV",
+   "pos": "MID",
+   "gws": {
+    "12": {
+     "p": 2,
+     "c": 2,
+     "b": 0,
+     "m": 62,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": false
+    },
+    "13": {
+     "p": 10,
+     "c": 10,
+     "b": 2,
+     "m": 90,
+     "g": 0,
+     "a": 1,
+     "cs": 1,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": false
+    },
+    "14": {
+     "p": 8,
+     "c": 8,
+     "b": 1,
+     "m": 90,
+     "g": 1,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": false
+    },
+    "15": {
+     "p": 2,
+     "c": 2,
+     "b": 0,
+     "m": 90,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 22,
+   "counted": 22,
+   "bonus": 3,
+   "mins": 332,
+   "goals": 1,
+   "assists": 1,
+   "cs": 1,
+   "starts": 4
   },
   {
    "id": 277,
@@ -3110,87 +3191,6 @@
    "assists": 0,
    "cs": 3,
    "starts": 5
-  },
-  {
-   "id": 183,
-   "name": "Rudoni",
-   "full": "Jack Rudoni",
-   "club": "COV",
-   "pos": "MID",
-   "gws": {
-    "12": {
-     "p": 2,
-     "c": 2,
-     "b": 0,
-     "m": 62,
-     "g": 0,
-     "a": 0,
-     "cs": 0,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": false
-    },
-    "13": {
-     "p": 10,
-     "c": 10,
-     "b": 2,
-     "m": 90,
-     "g": 0,
-     "a": 1,
-     "cs": 1,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": false
-    },
-    "14": {
-     "p": 8,
-     "c": 8,
-     "b": 1,
-     "m": 90,
-     "g": 1,
-     "a": 0,
-     "cs": 0,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": false
-    },
-    "15": {
-     "p": 0,
-     "c": 0,
-     "b": 0,
-     "m": 0,
-     "g": 0,
-     "a": 0,
-     "cs": 0,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": true
-    }
-   },
-   "own": 20,
-   "counted": 20,
-   "bonus": 3,
-   "mins": 242,
-   "goals": 1,
-   "assists": 1,
-   "cs": 1,
-   "starts": 3
   },
   {
    "id": 453,
@@ -3683,10 +3683,10 @@
      "prov": false
     },
     "15": {
-     "p": 0,
+     "p": -2,
      "c": 0,
      "b": 0,
-     "m": 0,
+     "m": 90,
      "g": 0,
      "a": 0,
      "cs": 0,
@@ -3699,14 +3699,14 @@
      "prov": true
     }
    },
-   "own": 31,
+   "own": 29,
    "counted": 3,
    "bonus": 0,
-   "mins": 1142,
+   "mins": 1232,
    "goals": 0,
    "assists": 1,
    "cs": 1,
-   "starts": 13
+   "starts": 14
   },
   {
    "id": 423,
@@ -3878,10 +3878,10 @@
      "prov": false
     },
     "15": {
-     "p": 0,
+     "p": 2,
      "c": 0,
      "b": 0,
-     "m": 0,
+     "m": 90,
      "g": 0,
      "a": 0,
      "cs": 0,
@@ -3894,14 +3894,14 @@
      "prov": true
     }
    },
-   "own": 21,
+   "own": 23,
    "counted": 2,
    "bonus": 6,
-   "mins": 270,
+   "mins": 360,
    "goals": 0,
    "assists": 0,
    "cs": 2,
-   "starts": 3
+   "starts": 4
   },
   {
    "id": 212,
