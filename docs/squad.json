@@ -1,5 +1,5 @@
 {
- "generated": "14 Dec 2026, 13:57 UTC",
+ "generated": "15 Dec 2026, 11:23 UTC",
  "gw": 15,
  "deadline": "2026-12-12T13:30:00Z",
  "budget": 100.0,
@@ -37,7 +37,7 @@
      "gw": 16,
      "opp": "MUN",
      "ha": "H",
-     "fdr": 3
+     "fdr": 2
     },
     {
      "gw": 17,
@@ -49,7 +49,7 @@
      "gw": 18,
      "opp": "FUL",
      "ha": "A",
-     "fdr": 3
+     "fdr": 2
     },
     {
      "gw": 19,
@@ -84,7 +84,7 @@
      "gw": 15,
      "opp": "HUL",
      "ha": "A",
-     "fdr": 2
+     "fdr": 3
     },
     {
      "gw": 16,
@@ -123,7 +123,7 @@
    "clubName": "Arsenal",
    "pos": "DEF",
    "price": 5.6,
-   "sel": 40.5,
+   "sel": 40.4,
    "pts": 65,
    "ppg": 4.6,
    "starts": 13,
@@ -143,7 +143,7 @@
      "gw": 16,
      "opp": "MUN",
      "ha": "H",
-     "fdr": 3
+     "fdr": 2
     },
     {
      "gw": 17,
@@ -155,7 +155,7 @@
      "gw": 18,
      "opp": "FUL",
      "ha": "A",
-     "fdr": 3
+     "fdr": 2
     },
     {
      "gw": 19,
@@ -176,7 +176,7 @@
    "clubName": "Liverpool",
    "pos": "DEF",
    "price": 6.5,
-   "sel": 14.2,
+   "sel": 13.9,
    "pts": 56,
    "ppg": 4.0,
    "starts": 14,
@@ -202,7 +202,7 @@
      "gw": 17,
      "opp": "HUL",
      "ha": "A",
-     "fdr": 2
+     "fdr": 3
     },
     {
      "gw": 18,
@@ -243,13 +243,13 @@
      "gw": 15,
      "opp": "CHE",
      "ha": "H",
-     "fdr": 4
+     "fdr": 3
     },
     {
      "gw": 16,
      "opp": "HUL",
      "ha": "H",
-     "fdr": 2
+     "fdr": 3
     },
     {
      "gw": 17,
@@ -283,10 +283,10 @@
    "pos": "DEF",
    "price": 3.9,
    "sel": 5.1,
-   "pts": 46,
-   "ppg": 3.8,
-   "starts": 12,
-   "mins": 1022,
+   "pts": 53,
+   "ppg": 4.1,
+   "starts": 13,
+   "mins": 1112,
    "status": "a",
    "chance": "",
    "news": "",
@@ -355,13 +355,13 @@
      "gw": 16,
      "opp": "BOU",
      "ha": "A",
-     "fdr": 4
+     "fdr": 3
     },
     {
      "gw": 17,
      "opp": "CHE",
      "ha": "H",
-     "fdr": 4
+     "fdr": 3
     },
     {
      "gw": 18,
@@ -388,7 +388,7 @@
    "clubName": "Man Utd",
    "pos": "MID",
    "price": 11.7,
-   "sel": 21.1,
+   "sel": 20.9,
    "pts": 71,
    "ppg": 5.1,
    "starts": 14,
@@ -414,7 +414,7 @@
      "gw": 17,
      "opp": "NFO",
      "ha": "H",
-     "fdr": 3
+     "fdr": 2
     },
     {
      "gw": 18,
@@ -441,7 +441,7 @@
    "clubName": "Liverpool",
    "pos": "MID",
    "price": 6.9,
-   "sel": 17.7,
+   "sel": 17.6,
    "pts": 55,
    "ppg": 4.2,
    "starts": 12,
@@ -467,7 +467,7 @@
      "gw": 17,
      "opp": "HUL",
      "ha": "A",
-     "fdr": 2
+     "fdr": 3
     },
     {
      "gw": 18,
@@ -508,13 +508,13 @@
      "gw": 15,
      "opp": "CHE",
      "ha": "H",
-     "fdr": 4
+     "fdr": 3
     },
     {
      "gw": 16,
      "opp": "HUL",
      "ha": "H",
-     "fdr": 2
+     "fdr": 3
     },
     {
      "gw": 17,
@@ -561,7 +561,7 @@
      "gw": 15,
      "opp": "MUN",
      "ha": "H",
-     "fdr": 3
+     "fdr": 2
     },
     {
      "gw": 16,
@@ -601,10 +601,10 @@
    "pos": "MID",
    "price": 4.5,
    "sel": 3.7,
-   "pts": 45,
+   "pts": 48,
    "ppg": 3.2,
-   "starts": 14,
-   "mins": 1210,
+   "starts": 15,
+   "mins": 1300,
    "status": "a",
    "chance": "",
    "news": "",
@@ -653,7 +653,7 @@
    "clubName": "Man City",
    "pos": "FWD",
    "price": 15.8,
-   "sel": 77.9,
+   "sel": 78.0,
    "pts": 101,
    "ppg": 6.7,
    "starts": 15,
@@ -667,13 +667,13 @@
      "gw": 15,
      "opp": "CHE",
      "ha": "H",
-     "fdr": 4
+     "fdr": 3
     },
     {
      "gw": 16,
      "opp": "HUL",
      "ha": "H",
-     "fdr": 2
+     "fdr": 3
     },
     {
      "gw": 17,
@@ -706,7 +706,7 @@
    "clubName": "Chelsea",
    "pos": "FWD",
    "price": 7.5,
-   "sel": 22.7,
+   "sel": 22.6,
    "pts": 47,
    "ppg": 7.8,
    "starts": 6,
@@ -759,7 +759,7 @@
    "clubName": "Leeds",
    "pos": "FWD",
    "price": 6.4,
-   "sel": 26.5,
+   "sel": 26.7,
    "pts": 72,
    "ppg": 4.8,
    "starts": 15,
@@ -791,7 +791,7 @@
      "gw": 18,
      "opp": "HUL",
      "ha": "A",
-     "fdr": 2
+     "fdr": 3
     },
     {
      "gw": 19,
