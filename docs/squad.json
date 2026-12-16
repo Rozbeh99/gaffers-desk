@@ -1,7 +1,7 @@
 {
- "generated": "15 Dec 2026, 11:23 UTC",
- "gw": 15,
- "deadline": "2026-12-12T13:30:00Z",
+ "generated": "16 Dec 2026, 05:54 UTC",
+ "gw": 16,
+ "deadline": "2026-12-19T11:00:00Z",
  "budget": 100.0,
  "sellValue": 98.3,
  "marketValue": 98.9,
@@ -28,12 +28,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "BOU",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
      "gw": 16,
      "opp": "MUN",
      "ha": "H",
@@ -56,6 +50,12 @@
      "opp": "IPS",
      "ha": "H",
      "fdr": 2
+    },
+    {
+     "gw": 20,
+     "opp": "BRE",
+     "ha": "H",
+     "fdr": 3
     }
    ]
   },
@@ -81,12 +81,6 @@
    "role": "bench",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "HUL",
-     "ha": "A",
-     "fdr": 3
-    },
-    {
      "gw": 16,
      "opp": "LIV",
      "ha": "A",
@@ -109,6 +103,12 @@
      "opp": "MCI",
      "ha": "A",
      "fdr": 5
+    },
+    {
+     "gw": 20,
+     "opp": "FUL",
+     "ha": "A",
+     "fdr": 2
     }
    ]
   },
@@ -134,12 +134,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "BOU",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
      "gw": 16,
      "opp": "MUN",
      "ha": "H",
@@ -162,6 +156,12 @@
      "opp": "IPS",
      "ha": "H",
      "fdr": 2
+    },
+    {
+     "gw": 20,
+     "opp": "BRE",
+     "ha": "H",
+     "fdr": 3
     }
    ]
   },
@@ -176,7 +176,7 @@
    "clubName": "Liverpool",
    "pos": "DEF",
    "price": 6.5,
-   "sel": 13.9,
+   "sel": 13.8,
    "pts": 56,
    "ppg": 4.0,
    "starts": 14,
@@ -186,12 +186,6 @@
    "news": "Knee injury - 50% chance of playing",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 15,
-     "opp": "LEE",
-     "ha": "H",
-     "fdr": 3
-    },
     {
      "gw": 16,
      "opp": "TOT",
@@ -215,6 +209,12 @@
      "opp": "COV",
      "ha": "H",
      "fdr": 2
+    },
+    {
+     "gw": 20,
+     "opp": "SUN",
+     "ha": "A",
+     "fdr": 3
     }
    ]
   },
@@ -240,12 +240,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "CHE",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
      "gw": 16,
      "opp": "HUL",
      "ha": "H",
@@ -268,6 +262,12 @@
      "opp": "TOT",
      "ha": "H",
      "fdr": 3
+    },
+    {
+     "gw": 20,
+     "opp": "LEE",
+     "ha": "A",
+     "fdr": 4
     }
    ]
   },
@@ -293,12 +293,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "TOT",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
      "gw": 16,
      "opp": "MCI",
      "ha": "A",
@@ -319,6 +313,12 @@
     {
      "gw": 19,
      "opp": "SUN",
+     "ha": "A",
+     "fdr": 3
+    },
+    {
+     "gw": 20,
+     "opp": "NFO",
      "ha": "A",
      "fdr": 3
     }
@@ -346,12 +346,6 @@
    "role": "bench",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "AVL",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
      "gw": 16,
      "opp": "BOU",
      "ha": "A",
@@ -374,6 +368,12 @@
      "opp": "LIV",
      "ha": "A",
      "fdr": 4
+    },
+    {
+     "gw": 20,
+     "opp": "IPS",
+     "ha": "A",
+     "fdr": 2
     }
    ]
   },
@@ -388,7 +388,7 @@
    "clubName": "Man Utd",
    "pos": "MID",
    "price": 11.7,
-   "sel": 20.9,
+   "sel": 20.8,
    "pts": 71,
    "ppg": 5.1,
    "starts": 14,
@@ -398,12 +398,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 15,
-     "opp": "CRY",
-     "ha": "A",
-     "fdr": 2
-    },
     {
      "gw": 16,
      "opp": "ARS",
@@ -427,6 +421,12 @@
      "opp": "BHA",
      "ha": "A",
      "fdr": 4
+    },
+    {
+     "gw": 20,
+     "opp": "NEW",
+     "ha": "H",
+     "fdr": 3
     }
    ]
   },
@@ -452,12 +452,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "LEE",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
      "gw": 16,
      "opp": "TOT",
      "ha": "H",
@@ -480,6 +474,12 @@
      "opp": "COV",
      "ha": "H",
      "fdr": 2
+    },
+    {
+     "gw": 20,
+     "opp": "SUN",
+     "ha": "A",
+     "fdr": 3
     }
    ]
   },
@@ -505,12 +505,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "CHE",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
      "gw": 16,
      "opp": "HUL",
      "ha": "H",
@@ -533,6 +527,12 @@
      "opp": "TOT",
      "ha": "H",
      "fdr": 3
+    },
+    {
+     "gw": 20,
+     "opp": "LEE",
+     "ha": "A",
+     "fdr": 4
     }
    ]
   },
@@ -558,12 +558,6 @@
    "role": "bench",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "MUN",
-     "ha": "H",
-     "fdr": 2
-    },
-    {
      "gw": 16,
      "opp": "SUN",
      "ha": "A",
@@ -586,6 +580,12 @@
      "opp": "BRE",
      "ha": "A",
      "fdr": 4
+    },
+    {
+     "gw": 20,
+     "opp": "CHE",
+     "ha": "H",
+     "fdr": 3
     }
    ]
   },
@@ -611,12 +611,6 @@
    "role": "bench",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "TOT",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
      "gw": 16,
      "opp": "MCI",
      "ha": "A",
@@ -637,6 +631,12 @@
     {
      "gw": 19,
      "opp": "SUN",
+     "ha": "A",
+     "fdr": 3
+    },
+    {
+     "gw": 20,
+     "opp": "NFO",
      "ha": "A",
      "fdr": 3
     }
@@ -664,12 +664,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 15,
-     "opp": "CHE",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
      "gw": 16,
      "opp": "HUL",
      "ha": "H",
@@ -692,6 +686,12 @@
      "opp": "TOT",
      "ha": "H",
      "fdr": 3
+    },
+    {
+     "gw": 20,
+     "opp": "LEE",
+     "ha": "A",
+     "fdr": 4
     }
    ]
   },
@@ -706,7 +706,7 @@
    "clubName": "Chelsea",
    "pos": "FWD",
    "price": 7.5,
-   "sel": 22.6,
+   "sel": 22.5,
    "pts": 47,
    "ppg": 7.8,
    "starts": 6,
@@ -716,12 +716,6 @@
    "news": "Thigh injury - Unknown return date",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 15,
-     "opp": "MCI",
-     "ha": "A",
-     "fdr": 5
-    },
     {
      "gw": 16,
      "opp": "AVL",
@@ -745,6 +739,12 @@
      "opp": "NEW",
      "ha": "H",
      "fdr": 3
+    },
+    {
+     "gw": 20,
+     "opp": "CRY",
+     "ha": "A",
+     "fdr": 2
     }
    ]
   },
@@ -759,7 +759,7 @@
    "clubName": "Leeds",
    "pos": "FWD",
    "price": 6.4,
-   "sel": 26.7,
+   "sel": 26.8,
    "pts": 72,
    "ppg": 4.8,
    "starts": 15,
@@ -769,12 +769,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 15,
-     "opp": "LIV",
-     "ha": "A",
-     "fdr": 4
-    },
     {
      "gw": 16,
      "opp": "FUL",
@@ -798,6 +792,12 @@
      "opp": "EVE",
      "ha": "H",
      "fdr": 3
+    },
+    {
+     "gw": 20,
+     "opp": "MCI",
+     "ha": "H",
+     "fdr": 4
     }
    ]
   }
