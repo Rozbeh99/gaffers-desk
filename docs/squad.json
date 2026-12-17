@@ -1,5 +1,5 @@
 {
- "generated": "17 Dec 2026, 12:57 UTC",
+ "generated": "17 Dec 2026, 18:59 UTC",
  "gw": 16,
  "deadline": "2026-12-19T11:00:00Z",
  "budget": 100.0,
@@ -388,7 +388,7 @@
    "clubName": "Man Utd",
    "pos": "MID",
    "price": 11.7,
-   "sel": 20.6,
+   "sel": 20.5,
    "pts": 71,
    "ppg": 5.1,
    "starts": 14,
@@ -711,9 +711,9 @@
    "ppg": 7.8,
    "starts": 6,
    "mins": 521,
-   "status": "i",
-   "chance": "0",
-   "news": "Thigh injury - Unknown return date",
+   "status": "d",
+   "chance": "75",
+   "news": "Thigh injury - 75% chance of playing",
    "role": "xi",
    "fixtures": [
     {
@@ -759,14 +759,14 @@
    "clubName": "Leeds",
    "pos": "FWD",
    "price": 6.4,
-   "sel": 27.1,
+   "sel": 27.0,
    "pts": 72,
    "ppg": 4.8,
    "starts": 15,
    "mins": 1299,
-   "status": "a",
-   "chance": "100",
-   "news": "",
+   "status": "d",
+   "chance": "75",
+   "news": "Knock - 75% chance of playing",
    "role": "xi",
    "fixtures": [
     {
