@@ -1,5 +1,5 @@
 {
- "generated": "17 Dec 2026, 18:59 UTC",
+ "generated": "17 Dec 2026, 23:36 UTC",
  "gw": 16,
  "deadline": "2026-12-19T11:00:00Z",
  "budget": 100.0,
@@ -176,7 +176,7 @@
    "clubName": "Liverpool",
    "pos": "DEF",
    "price": 6.5,
-   "sel": 13.6,
+   "sel": 13.5,
    "pts": 56,
    "ppg": 4.0,
    "starts": 14,
