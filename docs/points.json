@@ -14,13 +14,14 @@
   12,
   13,
   14,
-  15
+  15,
+  16
  ],
  "team": {
   "total": 853,
   "rank": 2330290,
-  "percentile": 80,
-  "managers": 11445767,
+  "percentile": null,
+  "managers": 11448574,
   "bench": 99,
   "hits": 0,
   "best": 95,
@@ -310,6 +311,25 @@
     "best": 145,
     "prov": false,
     "rankDelta": -767815
+   },
+   {
+    "gw": 16,
+    "points": 0,
+    "gross": 0,
+    "hit": 0,
+    "transfers": 2,
+    "bench": 0,
+    "rank": 2330290,
+    "gwRank": null,
+    "value": 101.2,
+    "bank": 0.0,
+    "chip": null,
+    "captain": "Haaland",
+    "captainPts": 0,
+    "avg": 0,
+    "best": null,
+    "prov": true,
+    "rankDelta": 0
    }
   ]
  },
@@ -560,6 +580,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 2,
+     "role": "xi",
+     "cap": true,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 101,
@@ -817,6 +853,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 71,
@@ -1074,6 +1126,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 70,
@@ -1331,6 +1399,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 65,
@@ -1990,6 +2074,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 72,
@@ -2247,6 +2347,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 53,
@@ -2376,6 +2492,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 37,
@@ -2505,6 +2637,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": true,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 29,
@@ -2762,6 +2910,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 48,
@@ -2987,6 +3151,22 @@
      "subOn": true,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 36,
@@ -3068,6 +3248,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 22,
@@ -3246,6 +3442,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 20,
@@ -3892,6 +4104,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 23,
@@ -4294,6 +4522,72 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 334,
+   "name": "Muharemović",
+   "full": "Tarik Muharemović",
+   "club": "LEE",
+   "pos": "DEF",
+   "gws": {
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 504,
+   "name": "Vuskovic",
+   "full": "Luka Vušković",
+   "club": "BHA",
+   "pos": "DEF",
+   "gws": {
+    "16": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 0,
