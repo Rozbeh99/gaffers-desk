@@ -18,10 +18,10 @@
   16
  ],
  "team": {
-  "total": 921,
-  "rank": 1637160,
+  "total": 950,
+  "rank": 1632260,
   "percentile": 5,
-  "managers": 11458898,
+  "managers": 11459777,
   "bench": 105,
   "hits": 0,
   "best": 97,
@@ -319,7 +319,7 @@
     "hit": 0,
     "transfers": 2,
     "bench": 6,
-    "rank": 1637160,
+    "rank": 1632260,
     "gwRank": 495104,
     "value": 101.2,
     "bank": 0.0,
@@ -329,7 +329,7 @@
     "avg": 62,
     "best": 151,
     "prov": true,
-    "rankDelta": 693130
+    "rankDelta": 698030
    }
   ]
  },
