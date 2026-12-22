@@ -595,6 +595,9 @@
   function writeDone(o){ try{ localStorage.setItem(KEY, JSON.stringify(o)); }catch(e){} }
   var done = readDone();
 
+  /* the advice was written for an earlier gameweek: never present it as current */
+  var STALE = !!DATA.adviceStale;
+
   /* ---------- header ---------- */
   $('seasonLbl').textContent = SEASON.season;
   $('whoami').innerHTML = (SEASON.teamName ? '<strong>' + esc(SEASON.teamName) + '</strong> · ' : '') +
@@ -626,7 +629,8 @@
         : 'Market value, no rises banked yet'],
     ['Spending power', '£' + ((DATA.sellValue != null ? DATA.sellValue : value) + (DATA.budget - value)).toFixed(1) + 'm',
       '', 'Sell value plus whatever is in the bank'],
-    ['Captain', DATA.captain, 'accent', 'Vice: ' + DATA.vice],
+    ['Captain', DATA.captain, 'accent', 'Vice: ' + DATA.vice + (STALE ? ' (as last set)' : '')],
+    STALE ? ['Moves advised', '\u2014', '', 'No advice here for GW' + DATA.gw + ' yet'] :
     ['Moves advised', String(DATA.moves.length), 'sig', netDelta === 0 ? 'Net cost £0.0m' : 'Net £' + netDelta.toFixed(1) + 'm'],
     ['Injury flags', String(flagged.length), flagged.length ? 'sig' : 'accent',
       flagged.length ? flagged.map(function(p){return p.name;}).join(', ') : 'All 15 fit and available']
@@ -789,7 +793,9 @@
   $('moves').innerHTML = DATA.moves.map(moveHTML).join('');
   $('moveCnt').textContent = DATA.moves.length || '';
   if(!DATA.moves.length) $('moveCnt').style.display = 'none';
-  $('movesLede').textContent = DATA.moves.length
+  $('movesLede').textContent = STALE
+    ? 'No advice has been published here for GW' + DATA.gw + ' yet. Your squad, prices and fixtures are up to date.'
+    : DATA.moves.length
     ? DATA.moves.length + ' change' + (DATA.moves.length > 1 ? 's' : '') +
       ', costing £' + Math.abs(netDelta).toFixed(1) + 'm net. Each one swaps a player with real minutes risk for a guaranteed starter — the reasoning is under every card.'
     : 'No changes advised this week. Hold your transfer.';
@@ -806,7 +812,9 @@
     if(card) card.classList.toggle('done', !!done[key]);
   });
 
-  $('capLine').textContent = DATA.captain + ' takes the armband, ' + DATA.vice +
+  $('capLine').textContent = STALE
+    ? 'In GW' + DATA.squadFromGw + ' you had ' + DATA.captain + ' as captain and ' + DATA.vice + ' as vice.'
+    : DATA.captain + ' takes the armband, ' + DATA.vice +
     ' as vice. If ' + DATA.captain + ' is benched or pulls out late, the armband moves to ' + DATA.vice + ' automatically.';
   $('chipAdvice').textContent = DATA.chips.advice;
   $('chipRow').innerHTML = DATA.chips.available.map(function(c){
@@ -851,11 +859,11 @@
       writeConf(conf); renderConfirm();
     });
   }
-  renderConfirm();
+  if(!STALE) renderConfirm();
 
   /* ---------- verdict panel (hold / act) ---------- */
   var A = DATA.advice;
-  if(A){
+  if(A && !STALE){
     $('verdictSlot').innerHTML =
       '<div class="verdict"><div class="vh"><div class="vtag">Verdict · ' + esc(A.verdict) + '</div>' +
         '<h3>' + esc(A.headline) + '</h3><p class="vb">' + esc(A.body) + '</p></div>' +
@@ -1019,9 +1027,9 @@
         '<div class="t">Keeping this current</div>' +
         '<div class="s"><b>Numbers</b> \u2014 prices, points, bonus, injuries, rank \u2014 rebuild ' +
         'themselves every two hours. Last build ' + esc(DATA.generated || 'unknown') + '.<br>' +
-        '<b>The verdict</b> is a judgement call and only changes when the analysis runs' +
-        (verdictAge ? ', last written ' + esc(verdictAge) : '') + '. It runs automatically ' +
-        'every Thursday evening, before the deadline.</div></div>' +
+        '<b>The verdict</b> is a judgement call and does not update here by itself. ' +
+        (STALE ? 'The last one published here was for GW' + esc(DATA.advice.forGw) + ', so it is hidden.'
+               : (verdictAge ? 'Last written ' + esc(verdictAge) + '.' : '')) + '</div></div>' +
       '<div class="acts">' +
         '<a class="primary" href="https://claude.ai/code/routines" target="_blank" rel="noopener">Run the analysis</a>' +
         '<a href="https://github.com/Rozbeh99/gaffers-desk/actions/workflows/refresh.yml" target="_blank" rel="noopener">Rebuild numbers</a>' +

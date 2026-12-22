@@ -19,6 +19,7 @@ import re
 import sys
 
 import make_icon
+from season_log import fill
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -60,6 +61,8 @@ squad = json.load(io.open(os.path.join(HERE, 'squad.json'), encoding='utf-8'))
 season = json.load(io.open(os.path.join(HERE, 'season.json'), encoding='utf-8'))
 points = json.load(io.open(os.path.join(HERE, 'points.json'), encoding='utf-8'))
 advice = json.load(io.open(os.path.join(HERE, 'advice.json'), encoding='utf-8'))
+season = fill(season, points)
+advice['stale'] = squad['adviceStale']     # written for an earlier gameweek
 season_pub = public_season(season)
 
 # squad.json carries generated=None; build_page.py stamps its own copy at render

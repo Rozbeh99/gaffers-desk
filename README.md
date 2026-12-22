@@ -19,7 +19,7 @@ else can read it too — a Shortcut, a widget, a script.
 | [`api.json`](api.json) | index: team, gameweek, when it was last built |
 | [`squad.json`](squad.json) | the 15, with market price, **selling** price, status, and the next five fixtures each |
 | [`points.json`](points.json) | every score and the bonus inside it, per player per gameweek, plus team totals, rank and past seasons |
-| [`advice.json`](advice.json) | this gameweek's verdict, the evidence behind it, and what could not be verified |
+| [`advice.json`](advice.json) | the last verdict published here, the evidence behind it, and what could not be verified. `stale` is true when it was written for an earlier gameweek |
 | [`season.json`](season.json) | the running log: every gameweek, every transfer, and the calls that were wrong |
 
 Read-only, no auth, and CORS-open by virtue of being GitHub Pages.

@@ -32,5 +32,6 @@
   "COULD NOT VERIFY: Daniel Muñoz's current club (flagged as ambiguous in the source that named him as a defensive replacement candidate) - disregard until confirmed. Also could not fully verify Szoboszlai's current fitness (only ambiguous, seemingly off-season-mismatched injury threads found) - treat as fit per the API's status='a' but worth a last look before the deadline."
  ],
  "updated": "17 Sep 2026, 18:17 UTC",
- "forGw": 5
+ "forGw": 5,
+ "stale": true
 }

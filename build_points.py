@@ -58,14 +58,25 @@ avg_score = {e['id']: e['average_entry_score'] for e in boot['events']}
 high_score = {e['id']: e['highest_score'] for e in boot['events']}
 
 history = fetch(f'entry/{TEAM}/history/', 'history.json', force=True)
+transfers = fetch(f'entry/{TEAM}/transfers/', 'transfers.json', force=True)
+transfers.sort(key=lambda t: t['time'])
+last_picks = None     # the latest squad that carries over to the next gameweek
+free_hits = set()     # a Free Hit squad reverts, so its transfers do not count
 
 players = {}          # element id -> record
 team_gws = []
 
 for gw in gws:
     settled = checked.get(gw, False)
-    picks = fetch(f'entry/{TEAM}/event/{gw}/picks/', f'picks_gw{gw}.json', force=not settled)
-    live = fetch(f'event/{gw}/live/', f'live_gw{gw}.json', force=not settled)
+    # Only final scores may be reused. A copy saved mid-gameweek gets its own name,
+    # or it would be kept for good once the gameweek settles.
+    tag = '_final' if settled else ''
+    picks = fetch(f'entry/{TEAM}/event/{gw}/picks/', f'picks_gw{gw}{tag}.json', force=not settled)
+    live = fetch(f'event/{gw}/live/', f'live_gw{gw}{tag}.json', force=not settled)
+    if picks.get('active_chip') == 'freehit':
+        free_hits.add(gw)
+    else:
+        last_picks = picks
     stats = {e['id']: e['stats'] for e in live['elements']}
     subs_in = {s['element_in'] for s in picks.get('automatic_subs', [])}
     subs_out = {s['element_out'] for s in picks.get('automatic_subs', [])}
@@ -128,6 +139,11 @@ for gw in gws:
         'chip': picks.get('active_chip'),
         'captain': el[cap_id]['web_name'] if cap_id in el else None,
         'captainPts': cap_pts,
+        'vice': el[vice_id]['web_name'] if vice_id in el else None,
+        'deadline': next(e['deadline_time'] for e in boot['events'] if e['id'] == gw),
+        'moves': [{'out': el[t['element_out']]['web_name'], 'in': el[t['element_in']]['web_name']}
+                  for t in transfers if t['event'] == gw
+                  and t['element_out'] in el and t['element_in'] in el],
         'avg': avg_score.get(gw),
         'best': high_score.get(gw),
         'prov': not checked.get(gw, False),
@@ -159,6 +175,24 @@ out = {
 
 json.dump(out, open(os.path.join(HERE, 'points.json'), 'w', encoding='utf-8'),
           indent=1, ensure_ascii=False)
+
+# ---- the squad he actually owns, for build_dashboard_data.py ----
+# Purchase price = what the latest transfer in cost, or the launch price if he has
+# been there since GW1.
+if last_picks:
+    bought = {t['element_in']: t['element_in_cost'] for t in transfers if t['event'] not in free_hits}
+    mine = {
+        'fromGw': last_picks['entry_history']['event'],
+        'bank': last_picks['entry_history']['bank'] / 10.0,
+        'chipsUsed': [{'name': c['name'], 'gw': c['event']} for c in history.get('chips', [])],
+        'picks': [{
+            'id': p['element'], 'role': 'xi' if p['position'] <= 11 else 'bench',
+            'captain': p['is_captain'], 'vice': p['is_vice_captain'],
+            'paid': bought.get(p['element'],
+                               el[p['element']]['now_cost'] - el[p['element']]['cost_change_start']) / 10.0,
+        } for p in sorted(last_picks['picks'], key=lambda p: p['position'])],
+    }
+    json.dump(mine, open(os.path.join(HERE, 'my_team.json'), 'w', encoding='utf-8'), indent=1)
 
 print(f"points.json written - GW{gws[0] if gws else '-'}"
       f"{'-' + str(gws[-1]) if len(gws) > 1 else ''}, {len(out['players'])} players tracked")

@@ -30,12 +30,14 @@ for m in sorted([m for m in fx if m['event'] and anchor <= m['event'] < anchor +
                                   'fdr': m['team_a_difficulty']})
 
 
-LEDGER = json.load(open('prices.json', encoding='utf-8'))['bought']
+# the squad he owns, read from the FPL API by build_points.py (which runs first)
+MINE = json.load(open('my_team.json', encoding='utf-8'))
+PAID = {p['id']: p['paid'] for p in MINE['picks']}
 
-def selling_price(name, now):
+def selling_price(pid, now):
     """FPL rule: you keep what you paid plus HALF the rise, rounded down to 0.1.
     A price fall is absorbed in full - you sell at the lower current price."""
-    paid = LEDGER.get(name, {}).get('price')
+    paid = PAID.get(pid)
     if paid is None:
         return now, 0.0, None            # unknown purchase price: assume market
     rise = round(now - paid, 1)
@@ -44,10 +46,9 @@ def selling_price(name, now):
     keep = int(round(rise * 10)) // 2    # half the rise, in 0.1m units, rounded down
     return round(paid + keep / 10.0, 1), rise, paid
 
-def pack(key, role):
-    r = by_key[key]
+def pack(r, role):
     tid = name_to_tid[r['team_name']]
-    sell, rise, paid = selling_price(r['web_name'], float(r['now_cost']))
+    sell, rise, paid = selling_price(int(r['id']), float(r['now_cost']))
     return {
         'id': int(r['id']), 'name': r['web_name'],
         'sell': sell, 'rise': rise, 'paid': paid, 'full': (r['first_name'] + ' ' + r['second_name']).strip(),
@@ -59,37 +60,57 @@ def pack(key, role):
         'role': role, 'fixtures': team_fix[tid][:FN],
     }
 
-SQUAD = [
-    ('Raya|Arsenal', 'xi'), ('Dubravka|Spurs', 'bench'),
-    ('Calafiori|Arsenal', 'xi'), ('Virgil|Liverpool', 'xi'), ('Guéhi|Man City', 'xi'),
-    ('Egan|Hull City', 'xi'), ('van Ewijk|Coventry City', 'bench'),
-    ('B.Fernandes|Man Utd', 'xi'), ('Szoboszlai|Liverpool', 'xi'), ('Anderson|Man City', 'xi'),
-    ('Hughes|Crystal Palace', 'bench'), ('Slater|Hull City', 'bench'),
-    ('Haaland|Man City', 'xi'), ('João Pedro|Chelsea', 'xi'), ('Calvert-Lewin|Leeds', 'xi'),
-]
-squad = [pack(k, r) for k, r in SQUAD]
+squad = [pack(rows[str(p['id'])], p['role']) for p in MINE['picks']]
+if len(squad) != 15:
+    sys.exit(f'expected 15 players, got {len(squad)}')
+name_of = {p['id']: p['name'] for p in squad}
 
+# advice.json is written for one gameweek. Once that has passed it must not be
+# shown as if it were current, so everything that depends on it checks this flag.
 ADVICE = json.load(open('advice.json', encoding='utf-8'))
-MOVES = json.load(open('moves.json', encoding='utf-8'))
+fresh = ADVICE.get('forGw') == anchor
+if not fresh:
+    print(f"advice.json is for GW{ADVICE.get('forGw')}, not GW{anchor} - hiding it")
+
 moves = []
-for m in MOVES:
+for m in (json.load(open('moves.json', encoding='utf-8')) if fresh else []):
     o, i = by_key[m['out']], by_key[m['in']]
-    moves.append({'out': pack(m['out'], 'out'), 'in': pack(m['in'], 'in'),
+    moves.append({'out': pack(o, 'out'), 'in': pack(i, 'in'),
                   'delta': round(float(i['now_cost']) - float(o['now_cost']), 1),
                   'priority': m['priority'], 'reason': m['reason'], 'gain': m['gain']})
 
+# armband: this week's advice if there is any, otherwise what he last set
+captain = (fresh and ADVICE.get('captain')) or next(name_of[p['id']] for p in MINE['picks'] if p['captain'])
+vice = (fresh and ADVICE.get('vice')) or next(name_of[p['id']] for p in MINE['picks'] if p['vice'])
+
+CHIP = {'wildcard': 'Wildcard', 'freehit': 'Free Hit', 'bboost': 'Bench Boost', '3xc': 'Triple Captain'}
+chips_left = []
+for c in d.get('chips', []):
+    used = any(u['name'] == c['name'] and c['start_event'] <= u['gw'] <= c['stop_event']
+               for u in MINE['chipsUsed'])
+    if not used and c['start_event'] <= anchor <= c['stop_event']:
+        chips_left.append((CHIP.get(c['name'], c['name']), c['stop_event']))
+if fresh and ADVICE.get('chips'):
+    chip_text = ADVICE['chips']
+elif chips_left:
+    chip_text = 'Still unused: ' + ', '.join(f'{n} (by GW{g})' for n, g in chips_left) + \
+                '. Unused chips do not carry over.'
+else:
+    chip_text = 'No chips left to play in this half of the season.'
+
+market = round(sum(p['price'] for p in squad), 1)
 out = {
     'generated': None,           # stamped by the shell after the script runs
     'gw': anchor, 'deadline': deadline,
-    'budget': 100.0,
+    'budget': round(market + MINE['bank'], 1),   # the page works out the bank from this
     'sellValue': round(sum(p['sell'] for p in squad), 1),
     'marketValue': round(sum(p['price'] for p in squad), 1),
     'squad': squad, 'moves': moves,
-    'captain': 'Haaland', 'vice': 'B.Fernandes',
-    'chips': {'available': ['Wildcard x2', 'Free Hit x2', 'Bench Boost x2'],
-              'advice': "Hold everything. Triple Captain is already spent (Haaland, GW3, 27 points). No injury crisis - João Pedro's knee knock is a day-to-day doubt with a ready-made bench route (Slater, himself a confirmed starter for Hull this week), not a squad emergency - and no double gameweek to justify Bench Boost or Free Hit. Wildcard timing has no strong consensus (Fantasy Football Scout's chip guide gives no clear lean for this exact week), and the squad doesn't need surgery: one clear non-starter (Hughes) sat harmlessly at the bottom of the bench costs nothing to hold. All three remaining chip pairs expire at the GW19 deadline (2 Jan 2027) and do not carry over."},
-    'benchOrder': ['Slater', 'van Ewijk', 'Hughes', 'Dubravka'],
-    'advice': ADVICE,          # the verdict panel renders only if this is present
+    'captain': captain, 'vice': vice,
+    'squadFromGw': MINE['fromGw'],
+    'chips': {'available': [n for n, _ in chips_left], 'advice': chip_text},
+    'benchOrder': [p['name'] for p in squad if p['role'] == 'bench'],
+    'advice': ADVICE, 'adviceStale': not fresh,
 
 }
 json.dump(out, open('squad.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)

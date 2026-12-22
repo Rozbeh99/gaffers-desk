@@ -128,18 +128,19 @@
   },
   {
    "gw": 5,
-   "state": "upcoming",
+   "state": "complete",
    "deadline": "2026-09-18T17:30:00Z",
-   "squadValue": 99.9,
+   "squadValue": 100.0,
    "bank": 0.5,
    "freeTransfers": 2,
    "captain": "Haaland",
    "vice": "B.Fernandes",
    "chip": null,
-   "points": null,
+   "points": 37,
    "transfers": [],
-   "headline": "Hold. Captain Haaland (H v Sunderland) over João Pedro, whose knee knock stays unconfirmed past the deadline. Deadline Fri 18 Sep, 17:30 UTC.",
+   "headline": "37 points, -11 on the 48-point average. Overall rank 1,272,665.",
    "notes": [
+    "Advice before the deadline: Hold. Captain Haaland (H v Sunderland) over João Pedro, whose knee knock stays unconfirmed past the deadline. Deadline Fri 18 Sep, 17:30 UTC.",
     "João Pedro (knee, 75% per the FPL API) picked up the knock in the GW4 win over Hull; Xabi Alonso gave no committal answer at Thursday's press conference. Brentford host Chelsea at 19:00 UTC Friday - after our deadline - so this is a blind call either way. Kept in the XI rather than sold: premierleague.com's own advice is 'keep, consider benching', and Calvert-Lewin is already rostered as cover if he blanks.",
     "Captain switched to Haaland: home to newly-promoted Sunderland, four goals in his last three, still Man City's confirmed #1 penalty taker under Enzo Maresca, and the near-unanimous pick across RotoWire, Fantasy Football Hub and Fantasy Football Scout. Vice moves to Bruno Fernandes (nailed, Sunday fixture) rather than the doubtful João Pedro.",
     "Anderson and Szoboszlai both reviewed as possible sells and both held: Anderson's recent withdrawal was confirmed as cramp, not injury, and he's tipped for growing set-piece duties at City; Szoboszlai's form dip is real (4.5) but a huge GW1 outlier is skewing the season number, not a genuine collapse, per allaboutfpl.com.",
@@ -148,6 +149,266 @@
     "Calafiori rose again to £5.8m (sells £5.6m) and João Pedro to £7.8m (sells £7.6m); Anderson fell to £6.3m and Hughes to £4.4m. Spending power £99.9m (£99.4m sell value + £0.5m bank). Calafiori, Raya, Guéhi and Haaland were all close to a further rise as of last night.",
     "All chips held. No double gameweek and no injury crisis beyond a single day-to-day doubt that the squad already covers for free via the bench.",
     "COULD NOT VERIFY: Daniel Muñoz's current club (named in one source as a defensive replacement, ambiguous); Szoboszlai's exact current fitness beyond the API's status='a' (only mismatched/ambiguous injury threads found) - both checked 17 Sep 2026."
+   ],
+   "rank": 1272665,
+   "benchPoints": 0
+  },
+  {
+   "gw": 6,
+   "state": "complete",
+   "points": 49,
+   "deadline": "2026-10-10T10:00:00Z",
+   "rank": 2309988,
+   "benchPoints": 6,
+   "squadValue": 99.8,
+   "bank": 0.6,
+   "captain": "Haaland",
+   "vice": "B.Fernandes",
+   "chip": null,
+   "transfers": [
+    {
+     "out": "Anderson",
+     "in": "Schade",
+     "state": "applied",
+     "cost": 0
+    }
+   ],
+   "headline": "49 points, -9 on the 58-point average. Overall rank 2,309,988.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
+  },
+  {
+   "gw": 7,
+   "state": "complete",
+   "points": 65,
+   "deadline": "2026-10-17T10:00:00Z",
+   "rank": 2309675,
+   "benchPoints": 3,
+   "squadValue": 98.8,
+   "bank": 1.5,
+   "captain": "Haaland",
+   "vice": "B.Fernandes",
+   "chip": null,
+   "transfers": [
+    {
+     "out": "Szoboszlai",
+     "in": "Buendía",
+     "state": "applied",
+     "cost": 0
+    }
+   ],
+   "headline": "65 points, +6 on the 59-point average. Overall rank 2,309,675.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
+  },
+  {
+   "gw": 8,
+   "state": "complete",
+   "points": 45,
+   "deadline": "2026-10-23T17:30:00Z",
+   "rank": 2380204,
+   "benchPoints": 0,
+   "squadValue": 98.9,
+   "bank": 1.5,
+   "captain": "Haaland",
+   "vice": "B.Fernandes",
+   "chip": null,
+   "transfers": [],
+   "headline": "45 points, +0 on the 45-point average. Overall rank 2,380,204.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
+  },
+  {
+   "gw": 9,
+   "state": "complete",
+   "points": 38,
+   "deadline": "2026-10-31T11:00:00Z",
+   "rank": 3105850,
+   "benchPoints": 3,
+   "squadValue": 97.6,
+   "bank": 2.6,
+   "captain": "Haaland",
+   "vice": "Calvert-Lewin",
+   "chip": null,
+   "transfers": [
+    {
+     "out": "Schade",
+     "in": "Tavernier",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "João Pedro",
+     "in": "Evanilson",
+     "state": "applied",
+     "cost": 0
+    }
+   ],
+   "headline": "38 points, -9 on the 47-point average. Overall rank 3,105,850.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
+  },
+  {
+   "gw": 10,
+   "state": "complete",
+   "points": 47,
+   "deadline": "2026-11-06T18:30:00Z",
+   "rank": 3684640,
+   "benchPoints": 2,
+   "squadValue": 97.8,
+   "bank": 2.6,
+   "captain": "Haaland",
+   "vice": "Calvert-Lewin",
+   "chip": null,
+   "transfers": [],
+   "headline": "47 points, -8 on the 55-point average. Overall rank 3,684,640.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
+  },
+  {
+   "gw": 11,
+   "state": "complete",
+   "points": 43,
+   "deadline": "2026-11-21T11:00:00Z",
+   "rank": 3308029,
+   "benchPoints": 1,
+   "squadValue": 97.7,
+   "bank": 2.6,
+   "captain": "Haaland",
+   "vice": "Evanilson",
+   "chip": null,
+   "transfers": [],
+   "headline": "43 points, +8 on the 35-point average. Overall rank 3,308,029.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
+  },
+  {
+   "gw": 12,
+   "state": "complete",
+   "points": 64,
+   "deadline": "2026-11-27T18:30:00Z",
+   "rank": 2590248,
+   "benchPoints": 3,
+   "squadValue": 97.5,
+   "bank": 2.6,
+   "captain": "B.Fernandes",
+   "vice": "Haaland",
+   "chip": null,
+   "transfers": [
+    {
+     "out": "Dubravka",
+     "in": "Verbruggen",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "Buendía",
+     "in": "Rudoni",
+     "state": "applied",
+     "cost": 0
+    }
+   ],
+   "headline": "64 points, +18 on the 46-point average. Overall rank 2,590,248.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
+  },
+  {
+   "gw": 13,
+   "state": "complete",
+   "points": 68,
+   "deadline": "2026-12-01T18:30:00Z",
+   "rank": 1751867,
+   "benchPoints": 12,
+   "squadValue": 99.6,
+   "bank": 0.8,
+   "captain": "Haaland",
+   "vice": "B.Fernandes",
+   "chip": null,
+   "transfers": [
+    {
+     "out": "Hughes",
+     "in": "Barnes",
+     "state": "applied",
+     "cost": 0
+    }
+   ],
+   "headline": "68 points, +25 on the 43-point average. Overall rank 1,751,867.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
+  },
+  {
+   "gw": 14,
+   "state": "complete",
+   "points": 53,
+   "deadline": "2026-12-05T11:00:00Z",
+   "rank": 1579475,
+   "benchPoints": 31,
+   "squadValue": 100.0,
+   "bank": 0.8,
+   "captain": "Haaland",
+   "vice": "B.Fernandes",
+   "chip": null,
+   "transfers": [],
+   "headline": "53 points, +5 on the 48-point average. Overall rank 1,579,475.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
+  },
+  {
+   "gw": 15,
+   "state": "complete",
+   "points": 42,
+   "deadline": "2026-12-12T13:30:00Z",
+   "rank": 2330290,
+   "benchPoints": 2,
+   "squadValue": 100.4,
+   "bank": 0.8,
+   "captain": "Haaland",
+   "vice": "B.Fernandes",
+   "chip": null,
+   "transfers": [],
+   "headline": "42 points, -13 on the 55-point average. Overall rank 2,330,290.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
+  },
+  {
+   "gw": 16,
+   "state": "complete",
+   "points": 99,
+   "deadline": "2026-12-19T11:00:00Z",
+   "rank": 1715715,
+   "benchPoints": 4,
+   "squadValue": 101.2,
+   "bank": 0.0,
+   "captain": "Haaland",
+   "vice": "Tavernier",
+   "chip": null,
+   "transfers": [
+    {
+     "out": "Virgil",
+     "in": "Muharemović",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "van Ewijk",
+     "in": "Vuskovic",
+     "state": "applied",
+     "cost": 0
+    }
+   ],
+   "headline": "99 points, +31 on the 68-point average. Overall rank 1,715,715.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
    ]
   }
  ],

@@ -2,11 +2,14 @@
 """Injects squad.json + season.json + points.json into template.html -> index.html."""
 import json, datetime, os, re, sys
 
+from season_log import fill
+
 sys.stdout.reconfigure(encoding='utf-8')
 
 squad = json.load(open('squad.json', encoding='utf-8'))
 season = json.load(open('season.json', encoding='utf-8'))
 points = json.load(open('points.json', encoding='utf-8')) if os.path.exists('points.json') else None
+season = fill(season, points)
 squad['generated'] = datetime.datetime.now(datetime.timezone.utc).strftime('%d %b %Y, %H:%M UTC')
 
 html = open('template.html', encoding='utf-8').read()
