@@ -4,8 +4,8 @@
   "id": 8625063,
   "name": "Babadook"
  },
- "generated": "22 Dec 2026, 06:39 UTC",
- "gameweek": 16,
+ "generated": "22 Dec 2026, 15:50 UTC",
+ "gameweek": 17,
  "endpoints": {
   "squad.json": "the 15, with prices, selling prices, status and the next five fixtures",
   "points.json": "every score and bonus per gameweek, team totals, rank, past seasons",
