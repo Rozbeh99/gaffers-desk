@@ -15,13 +15,14 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
  "team": {
   "total": 952,
   "rank": 1715715,
-  "percentile": 10,
-  "managers": 11479262,
+  "percentile": null,
+  "managers": 11481131,
   "bench": 88,
   "hits": 0,
   "best": 99,
@@ -425,6 +426,61 @@
     "best": 155,
     "prov": false,
     "rankDelta": 614575
+   },
+   {
+    "gw": 17,
+    "points": 0,
+    "gross": 0,
+    "hit": 0,
+    "transfers": 0,
+    "bench": 0,
+    "rank": 1715715,
+    "gwRank": null,
+    "value": 100.8,
+    "bank": 0.3,
+    "chip": "wildcard",
+    "captain": "Haaland",
+    "captainPts": 0,
+    "vice": "B.Fernandes",
+    "deadline": "2026-12-26T11:00:00Z",
+    "moves": [
+     {
+      "out": "Raya",
+      "in": "Tzolakis"
+     },
+     {
+      "out": "Guéhi",
+      "in": "De Cuyper"
+     },
+     {
+      "out": "Calafiori",
+      "in": "Silva"
+     },
+     {
+      "out": "Vuskovic",
+      "in": "Ajer"
+     },
+     {
+      "out": "Egan",
+      "in": "Hume"
+     },
+     {
+      "out": "Rudoni",
+      "in": "Groß"
+     },
+     {
+      "out": "Tavernier",
+      "in": "Wirtz"
+     },
+     {
+      "out": "Evanilson",
+      "in": "Barry"
+     }
+    ],
+    "avg": 0,
+    "best": null,
+    "prov": true,
+    "rankDelta": 0
    }
   ]
  },
@@ -691,6 +747,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 2,
+     "role": "xi",
+     "cap": true,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 114,
@@ -964,6 +1036,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": true,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 86,
@@ -1510,16 +1598,32 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "17": {
+     "p": 1,
+     "c": 1,
+     "b": 0,
+     "m": 25,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
-   "own": 83,
-   "counted": 66,
+   "own": 84,
+   "counted": 67,
    "bonus": 14,
-   "mins": 1389,
+   "mins": 1414,
    "goals": 9,
    "assists": 2,
    "cs": 8,
-   "starts": 16
+   "starts": 17
   },
   {
    "id": 8,
@@ -2684,6 +2788,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 38,
@@ -3102,6 +3222,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 50,
@@ -4004,6 +4140,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 31,
@@ -4037,16 +4189,32 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "17": {
+     "p": 1,
+     "c": 1,
+     "b": 0,
+     "m": 25,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
-   "own": 6,
-   "counted": 6,
+   "own": 7,
+   "counted": 7,
    "bonus": 0,
-   "mins": 90,
+   "mins": 115,
    "goals": 0,
    "assists": 0,
    "cs": 1,
-   "starts": 1
+   "starts": 2
   },
   {
    "id": 504,
@@ -4683,6 +4851,270 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 115,
+   "name": "De Cuyper",
+   "full": "Maxim De Cuyper",
+   "club": "BHA",
+   "pos": "DEF",
+   "gws": {
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 566,
+   "name": "Silva",
+   "full": "António João Pereira de Albuquerque Tavares da Silva",
+   "club": "BOU",
+   "pos": "DEF",
+   "gws": {
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 366,
+   "name": "Wirtz",
+   "full": "Florian Wirtz",
+   "club": "LIV",
+   "pos": "MID",
+   "gws": {
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 124,
+   "name": "Groß",
+   "full": "Pascal Groß",
+   "club": "BHA",
+   "pos": "MID",
+   "gws": {
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 249,
+   "name": "Barry",
+   "full": "Thierno Barry",
+   "club": "EVE",
+   "pos": "FWD",
+   "gws": {
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 572,
+   "name": "Tzolakis",
+   "full": "Konstantinos Tzolakis",
+   "club": "HUL",
+   "pos": "GK",
+   "gws": {
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 534,
+   "name": "Hume",
+   "full": "Trai Hume",
+   "club": "SUN",
+   "pos": "DEF",
+   "gws": {
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 87,
+   "name": "Ajer",
+   "full": "Kristoffer Ajer",
+   "club": "BRE",
+   "pos": "DEF",
+   "gws": {
+    "17": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 0,

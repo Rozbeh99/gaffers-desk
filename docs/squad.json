@@ -1,10 +1,10 @@
 {
- "generated": "26 Dec 2026, 05:47 UTC",
+ "generated": "26 Dec 2026, 12:56 UTC",
  "gw": 17,
  "deadline": "2026-12-26T11:00:00Z",
- "budget": 101.3,
- "sellValue": 99.6,
- "marketValue": 101.3,
+ "budget": 100.8,
+ "sellValue": 99.4,
+ "marketValue": 100.5,
  "squad": [
   {
    "id": 109,
@@ -17,7 +17,7 @@
    "clubName": "Brighton",
    "pos": "GK",
    "price": 5.0,
-   "sel": 28.9,
+   "sel": 29.1,
    "pts": 90,
    "ppg": 5.6,
    "starts": 16,
@@ -70,11 +70,11 @@
    "clubName": "Leeds",
    "pos": "DEF",
    "price": 5.5,
-   "sel": 15.7,
-   "pts": 85,
-   "ppg": 5.3,
-   "starts": 16,
-   "mins": 1440,
+   "sel": 16.0,
+   "pts": 86,
+   "ppg": 5.1,
+   "starts": 17,
+   "mins": 1464,
    "status": "a",
    "chance": "",
    "news": "",
@@ -113,76 +113,23 @@
    ]
   },
   {
-   "id": 388,
-   "name": "Guéhi",
+   "id": 115,
+   "name": "De Cuyper",
    "sell": 5.8,
-   "rise": -0.2,
-   "paid": 6.0,
-   "full": "Marc Guéhi",
-   "club": "MCI",
-   "clubName": "Man City",
-   "pos": "DEF",
-   "price": 5.8,
-   "sel": 11.1,
-   "pts": 55,
-   "ppg": 3.7,
-   "starts": 15,
-   "mins": 1260,
-   "status": "a",
-   "chance": "100",
-   "news": "",
-   "role": "xi",
-   "fixtures": [
-    {
-     "gw": 17,
-     "opp": "NEW",
-     "ha": "A",
-     "fdr": 3
-    },
-    {
-     "gw": 18,
-     "opp": "EVE",
-     "ha": "A",
-     "fdr": 3
-    },
-    {
-     "gw": 19,
-     "opp": "TOT",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
-     "gw": 20,
-     "opp": "LEE",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
-     "gw": 21,
-     "opp": "NFO",
-     "ha": "H",
-     "fdr": 2
-    }
-   ]
-  },
-  {
-   "id": 504,
-   "name": "Vuskovic",
-   "sell": 5.6,
    "rise": 0.0,
-   "paid": 5.6,
-   "full": "Luka Vušković",
+   "paid": 5.8,
+   "full": "Maxim De Cuyper",
    "club": "BHA",
    "clubName": "Brighton",
    "pos": "DEF",
-   "price": 5.6,
-   "sel": 15.0,
-   "pts": 95,
-   "ppg": 5.9,
+   "price": 5.8,
+   "sel": 55.8,
+   "pts": 105,
+   "ppg": 6.6,
    "starts": 16,
-   "mins": 1380,
+   "mins": 1314,
    "status": "a",
-   "chance": "100",
+   "chance": "",
    "news": "",
    "role": "xi",
    "fixtures": [
@@ -219,74 +166,21 @@
    ]
   },
   {
-   "id": 183,
-   "name": "Rudoni",
-   "sell": 5.0,
-   "rise": 0.1,
-   "paid": 5.0,
-   "full": "Jack Rudoni",
-   "club": "COV",
-   "clubName": "Coventry City",
-   "pos": "MID",
-   "price": 5.1,
-   "sel": 3.6,
-   "pts": 73,
+   "id": 566,
+   "name": "Silva",
+   "sell": 5.3,
+   "rise": 0.0,
+   "paid": 5.3,
+   "full": "António João Pereira de Albuquerque Tavares da Silva",
+   "club": "BOU",
+   "clubName": "Bournemouth",
+   "pos": "DEF",
+   "price": 5.3,
+   "sel": 7.8,
+   "pts": 74,
    "ppg": 4.6,
-   "starts": 15,
-   "mins": 1215,
-   "status": "d",
-   "chance": "75",
-   "news": "Shoulder injury - 75% chance of playing",
-   "role": "xi",
-   "fixtures": [
-    {
-     "gw": 17,
-     "opp": "CHE",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
-     "gw": 18,
-     "opp": "BRE",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
-     "gw": 19,
-     "opp": "LIV",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
-     "gw": 20,
-     "opp": "IPS",
-     "ha": "A",
-     "fdr": 2
-    },
-    {
-     "gw": 21,
-     "opp": "EVE",
-     "ha": "H",
-     "fdr": 3
-    }
-   ]
-  },
-  {
-   "id": 453,
-   "name": "Barnes",
-   "sell": 6.3,
-   "rise": 0.6,
-   "paid": 6.0,
-   "full": "Harvey Barnes",
-   "club": "NEW",
-   "clubName": "Newcastle",
-   "pos": "MID",
-   "price": 6.6,
-   "sel": 24.9,
-   "pts": 98,
-   "ppg": 6.1,
    "starts": 16,
-   "mins": 1411,
+   "mins": 1440,
    "status": "a",
    "chance": "",
    "news": "",
@@ -294,31 +188,31 @@
    "fixtures": [
     {
      "gw": 17,
-     "opp": "MCI",
-     "ha": "H",
-     "fdr": 4
-    },
-    {
-     "gw": 18,
-     "opp": "NFO",
-     "ha": "H",
-     "fdr": 2
-    },
-    {
-     "gw": 19,
-     "opp": "CHE",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
-     "gw": 20,
-     "opp": "MUN",
+     "opp": "TOT",
      "ha": "A",
      "fdr": 3
     },
     {
+     "gw": 18,
+     "opp": "CRY",
+     "ha": "A",
+     "fdr": 2
+    },
+    {
+     "gw": 19,
+     "opp": "AVL",
+     "ha": "H",
+     "fdr": 3
+    },
+    {
+     "gw": 20,
+     "opp": "BHA",
+     "ha": "A",
+     "fdr": 4
+    },
+    {
      "gw": 21,
-     "opp": "FUL",
+     "opp": "IPS",
      "ha": "H",
      "fdr": 2
     }
@@ -335,7 +229,7 @@
    "clubName": "Man Utd",
    "pos": "MID",
    "price": 11.7,
-   "sel": 21.3,
+   "sel": 20.9,
    "pts": 86,
    "ppg": 5.7,
    "starts": 15,
@@ -378,21 +272,74 @@
    ]
   },
   {
-   "id": 68,
-   "name": "Tavernier",
-   "sell": 6.6,
-   "rise": 0.4,
-   "paid": 6.4,
-   "full": "Marcus Tavernier",
-   "club": "BOU",
-   "clubName": "Bournemouth",
+   "id": 366,
+   "name": "Wirtz",
+   "sell": 8.1,
+   "rise": 0.0,
+   "paid": 8.1,
+   "full": "Florian Wirtz",
+   "club": "LIV",
+   "clubName": "Liverpool",
    "pos": "MID",
-   "price": 6.8,
-   "sel": 31.9,
-   "pts": 84,
-   "ppg": 5.2,
-   "starts": 15,
-   "mins": 1274,
+   "price": 8.1,
+   "sel": 37.5,
+   "pts": 88,
+   "ppg": 5.5,
+   "starts": 16,
+   "mins": 1321,
+   "status": "a",
+   "chance": "100",
+   "news": "",
+   "role": "xi",
+   "fixtures": [
+    {
+     "gw": 17,
+     "opp": "HUL",
+     "ha": "A",
+     "fdr": 3
+    },
+    {
+     "gw": 18,
+     "opp": "AVL",
+     "ha": "A",
+     "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "COV",
+     "ha": "H",
+     "fdr": 2
+    },
+    {
+     "gw": 20,
+     "opp": "SUN",
+     "ha": "A",
+     "fdr": 3
+    },
+    {
+     "gw": 21,
+     "opp": "CRY",
+     "ha": "H",
+     "fdr": 2
+    }
+   ]
+  },
+  {
+   "id": 453,
+   "name": "Barnes",
+   "sell": 6.3,
+   "rise": 0.6,
+   "paid": 6.0,
+   "full": "Harvey Barnes",
+   "club": "NEW",
+   "clubName": "Newcastle",
+   "pos": "MID",
+   "price": 6.6,
+   "sel": 25.4,
+   "pts": 98,
+   "ppg": 6.1,
+   "starts": 16,
+   "mins": 1411,
    "status": "a",
    "chance": "",
    "news": "",
@@ -400,33 +347,86 @@
    "fixtures": [
     {
      "gw": 17,
+     "opp": "MCI",
+     "ha": "H",
+     "fdr": 4
+    },
+    {
+     "gw": 18,
+     "opp": "NFO",
+     "ha": "H",
+     "fdr": 2
+    },
+    {
+     "gw": 19,
+     "opp": "CHE",
+     "ha": "A",
+     "fdr": 4
+    },
+    {
+     "gw": 20,
+     "opp": "MUN",
+     "ha": "A",
+     "fdr": 3
+    },
+    {
+     "gw": 21,
+     "opp": "FUL",
+     "ha": "H",
+     "fdr": 2
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "name": "Groß",
+   "sell": 6.4,
+   "rise": 0.0,
+   "paid": 6.4,
+   "full": "Pascal Groß",
+   "club": "BHA",
+   "clubName": "Brighton",
+   "pos": "MID",
+   "price": 6.4,
+   "sel": 50.2,
+   "pts": 100,
+   "ppg": 6.2,
+   "starts": 16,
+   "mins": 1420,
+   "status": "a",
+   "chance": "",
+   "news": "",
+   "role": "xi",
+   "fixtures": [
+    {
+     "gw": 17,
+     "opp": "FUL",
+     "ha": "A",
+     "fdr": 2
+    },
+    {
+     "gw": 18,
      "opp": "TOT",
      "ha": "A",
      "fdr": 3
     },
     {
-     "gw": 18,
-     "opp": "CRY",
-     "ha": "A",
+     "gw": 19,
+     "opp": "MUN",
+     "ha": "H",
      "fdr": 2
     },
     {
-     "gw": 19,
-     "opp": "AVL",
+     "gw": 20,
+     "opp": "BOU",
      "ha": "H",
      "fdr": 3
     },
     {
-     "gw": 20,
-     "opp": "BHA",
+     "gw": 21,
+     "opp": "BRE",
      "ha": "A",
      "fdr": 4
-    },
-    {
-     "gw": 21,
-     "opp": "IPS",
-     "ha": "H",
-     "fdr": 2
     }
    ]
   },
@@ -441,7 +441,7 @@
    "clubName": "Man City",
    "pos": "FWD",
    "price": 15.9,
-   "sel": 78.7,
+   "sel": 78.8,
    "pts": 114,
    "ppg": 7.1,
    "starts": 16,
@@ -484,6 +484,59 @@
    ]
   },
   {
+   "id": 249,
+   "name": "Barry",
+   "sell": 5.7,
+   "rise": 0.0,
+   "paid": 5.7,
+   "full": "Thierno Barry",
+   "club": "EVE",
+   "clubName": "Everton",
+   "pos": "FWD",
+   "price": 5.7,
+   "sel": 11.6,
+   "pts": 76,
+   "ppg": 4.8,
+   "starts": 16,
+   "mins": 1332,
+   "status": "a",
+   "chance": "",
+   "news": "",
+   "role": "xi",
+   "fixtures": [
+    {
+     "gw": 17,
+     "opp": "SUN",
+     "ha": "H",
+     "fdr": 2
+    },
+    {
+     "gw": 18,
+     "opp": "MCI",
+     "ha": "H",
+     "fdr": 4
+    },
+    {
+     "gw": 19,
+     "opp": "LEE",
+     "ha": "A",
+     "fdr": 4
+    },
+    {
+     "gw": 20,
+     "opp": "AVL",
+     "ha": "H",
+     "fdr": 3
+    },
+    {
+     "gw": 21,
+     "opp": "COV",
+     "ha": "A",
+     "fdr": 2
+    }
+   ]
+  },
+  {
    "id": 346,
    "name": "Calvert-Lewin",
    "sell": 6.2,
@@ -494,11 +547,11 @@
    "clubName": "Leeds",
    "pos": "FWD",
    "price": 6.5,
-   "sel": 29.9,
-   "pts": 83,
-   "ppg": 5.2,
-   "starts": 16,
-   "mins": 1389,
+   "sel": 30.5,
+   "pts": 84,
+   "ppg": 4.9,
+   "starts": 17,
+   "mins": 1413,
    "status": "a",
    "chance": "100",
    "news": "",
@@ -537,180 +590,21 @@
    ]
   },
   {
-   "id": 79,
-   "name": "Evanilson",
-   "sell": 6.5,
-   "rise": 0.4,
-   "paid": 6.3,
-   "full": "Francisco Evanilson de Lima Barbosa",
-   "club": "BOU",
-   "clubName": "Bournemouth",
-   "pos": "FWD",
-   "price": 6.7,
-   "sel": 26.6,
-   "pts": 82,
-   "ppg": 5.1,
-   "starts": 16,
-   "mins": 1314,
-   "status": "a",
-   "chance": "",
-   "news": "",
-   "role": "xi",
-   "fixtures": [
-    {
-     "gw": 17,
-     "opp": "TOT",
-     "ha": "A",
-     "fdr": 3
-    },
-    {
-     "gw": 18,
-     "opp": "CRY",
-     "ha": "A",
-     "fdr": 2
-    },
-    {
-     "gw": 19,
-     "opp": "AVL",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
-     "gw": 20,
-     "opp": "BHA",
-     "ha": "A",
-     "fdr": 4
-    },
-    {
-     "gw": 21,
-     "opp": "IPS",
-     "ha": "H",
-     "fdr": 2
-    }
-   ]
-  },
-  {
-   "id": 1,
-   "name": "Raya",
-   "sell": 6.1,
-   "rise": 0.2,
-   "paid": 6.0,
-   "full": "David Raya Martín",
-   "club": "ARS",
-   "clubName": "Arsenal",
-   "pos": "GK",
-   "price": 6.2,
-   "sel": 42.8,
-   "pts": 72,
-   "ppg": 4.5,
-   "starts": 16,
-   "mins": 1419,
-   "status": "a",
-   "chance": "100",
-   "news": "",
-   "role": "bench",
-   "fixtures": [
-    {
-     "gw": 17,
-     "opp": "CRY",
-     "ha": "A",
-     "fdr": 2
-    },
-    {
-     "gw": 18,
-     "opp": "FUL",
-     "ha": "A",
-     "fdr": 2
-    },
-    {
-     "gw": 19,
-     "opp": "IPS",
-     "ha": "H",
-     "fdr": 2
-    },
-    {
-     "gw": 20,
-     "opp": "BRE",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
-     "gw": 21,
-     "opp": "HUL",
-     "ha": "A",
-     "fdr": 3
-    }
-   ]
-  },
-  {
-   "id": 8,
-   "name": "Calafiori",
-   "sell": 5.5,
+   "id": 572,
+   "name": "Tzolakis",
+   "sell": 4.7,
    "rise": 0.0,
-   "paid": 5.5,
-   "full": "Riccardo Calafiori",
-   "club": "ARS",
-   "clubName": "Arsenal",
-   "pos": "DEF",
-   "price": 5.5,
-   "sel": 37.0,
-   "pts": 65,
-   "ppg": 4.6,
-   "starts": 13,
-   "mins": 1032,
-   "status": "a",
-   "chance": "100",
-   "news": "",
-   "role": "bench",
-   "fixtures": [
-    {
-     "gw": 17,
-     "opp": "CRY",
-     "ha": "A",
-     "fdr": 2
-    },
-    {
-     "gw": 18,
-     "opp": "FUL",
-     "ha": "A",
-     "fdr": 2
-    },
-    {
-     "gw": 19,
-     "opp": "IPS",
-     "ha": "H",
-     "fdr": 2
-    },
-    {
-     "gw": 20,
-     "opp": "BRE",
-     "ha": "H",
-     "fdr": 3
-    },
-    {
-     "gw": 21,
-     "opp": "HUL",
-     "ha": "A",
-     "fdr": 3
-    }
-   ]
-  },
-  {
-   "id": 277,
-   "name": "Egan",
-   "sell": 3.9,
-   "rise": -0.1,
-   "paid": 4.0,
-   "full": "John Egan",
+   "paid": 4.7,
+   "full": "Konstantinos Tzolakis",
    "club": "HUL",
    "clubName": "Hull City",
-   "pos": "DEF",
-   "price": 3.9,
-   "sel": 5.0,
-   "pts": 53,
-   "ppg": 3.8,
-   "starts": 14,
-   "mins": 1194,
+   "pos": "GK",
+   "price": 4.7,
+   "sel": 14.9,
+   "pts": 84,
+   "ppg": 5.2,
+   "starts": 16,
+   "mins": 1440,
    "status": "a",
    "chance": "",
    "news": "",
@@ -743,6 +637,112 @@
     {
      "gw": 21,
      "opp": "ARS",
+     "ha": "H",
+     "fdr": 4
+    }
+   ]
+  },
+  {
+   "id": 534,
+   "name": "Hume",
+   "sell": 4.1,
+   "rise": 0.0,
+   "paid": 4.1,
+   "full": "Trai Hume",
+   "club": "SUN",
+   "clubName": "Sunderland",
+   "pos": "DEF",
+   "price": 4.1,
+   "sel": 3.1,
+   "pts": 62,
+   "ppg": 4.1,
+   "starts": 13,
+   "mins": 1180,
+   "status": "a",
+   "chance": "",
+   "news": "",
+   "role": "bench",
+   "fixtures": [
+    {
+     "gw": 17,
+     "opp": "EVE",
+     "ha": "A",
+     "fdr": 3
+    },
+    {
+     "gw": 18,
+     "opp": "MUN",
+     "ha": "A",
+     "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "HUL",
+     "ha": "H",
+     "fdr": 3
+    },
+    {
+     "gw": 20,
+     "opp": "LIV",
+     "ha": "H",
+     "fdr": 4
+    },
+    {
+     "gw": 21,
+     "opp": "CHE",
+     "ha": "A",
+     "fdr": 4
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "name": "Ajer",
+   "sell": 4.7,
+   "rise": 0.0,
+   "paid": 4.7,
+   "full": "Kristoffer Ajer",
+   "club": "BRE",
+   "clubName": "Brentford",
+   "pos": "DEF",
+   "price": 4.7,
+   "sel": 7.3,
+   "pts": 68,
+   "ppg": 4.5,
+   "starts": 15,
+   "mins": 1350,
+   "status": "a",
+   "chance": "100",
+   "news": "",
+   "role": "bench",
+   "fixtures": [
+    {
+     "gw": 17,
+     "opp": "IPS",
+     "ha": "A",
+     "fdr": 2
+    },
+    {
+     "gw": 18,
+     "opp": "COV",
+     "ha": "A",
+     "fdr": 2
+    },
+    {
+     "gw": 19,
+     "opp": "CRY",
+     "ha": "H",
+     "fdr": 2
+    },
+    {
+     "gw": 20,
+     "opp": "ARS",
+     "ha": "A",
+     "fdr": 5
+    },
+    {
+     "gw": 21,
+     "opp": "BHA",
      "ha": "H",
      "fdr": 4
     }
@@ -804,20 +804,19 @@
  ],
  "moves": [],
  "captain": "Haaland",
- "vice": "Tavernier",
- "squadFromGw": 16,
+ "vice": "B.Fernandes",
+ "squadFromGw": 17,
  "chips": {
   "available": [
-   "Wildcard",
    "Free Hit",
    "Bench Boost"
   ],
-  "advice": "Still unused: Wildcard (by GW19), Free Hit (by GW19), Bench Boost (by GW19). Unused chips do not carry over."
+  "advice": "Still unused: Free Hit (by GW19), Bench Boost (by GW19). Unused chips do not carry over."
  },
  "benchOrder": [
-  "Raya",
-  "Calafiori",
-  "Egan",
+  "Tzolakis",
+  "Hume",
+  "Ajer",
   "Slater"
  ],
  "advice": {
