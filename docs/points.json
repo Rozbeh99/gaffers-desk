@@ -19,14 +19,14 @@
   17
  ],
  "team": {
-  "total": 1006,
-  "rank": 1649278,
-  "percentile": 25,
-  "managers": 11490612,
-  "bench": 104,
+  "total": 1012,
+  "rank": 1855168,
+  "percentile": 50,
+  "managers": 11492535,
+  "bench": 105,
   "hits": 0,
   "best": 99,
-  "avgTotal": 900,
+  "avgTotal": 915,
   "byGw": [
    {
     "gw": 1,
@@ -429,13 +429,13 @@
    },
    {
     "gw": 17,
-    "points": 54,
-    "gross": 54,
+    "points": 60,
+    "gross": 60,
     "hit": 0,
     "transfers": 0,
-    "bench": 16,
-    "rank": 1649278,
-    "gwRank": 2596617,
+    "bench": 17,
+    "rank": 1855168,
+    "gwRank": 5140375,
     "value": 100.8,
     "bank": 0.3,
     "chip": "wildcard",
@@ -477,10 +477,10 @@
       "in": "Barry"
      }
     ],
-    "avg": 42,
-    "best": 118,
+    "avg": 57,
+    "best": 136,
     "prov": true,
-    "rankDelta": 66437
+    "rankDelta": -139453
    }
   ]
  },
