@@ -19,10 +19,10 @@
   17
  ],
  "team": {
-  "total": 952,
-  "rank": 1715715,
+  "total": 1006,
+  "rank": 1649278,
   "percentile": 25,
-  "managers": 11485926,
+  "managers": 11486426,
   "bench": 104,
   "hits": 0,
   "best": 99,
@@ -434,7 +434,7 @@
     "hit": 0,
     "transfers": 0,
     "bench": 16,
-    "rank": 1715715,
+    "rank": 1649278,
     "gwRank": 2596617,
     "value": 100.8,
     "bank": 0.3,
@@ -480,7 +480,7 @@
     "avg": 42,
     "best": 118,
     "prov": true,
-    "rankDelta": 0
+    "rankDelta": 66437
    }
   ]
  },
@@ -4633,9 +4633,9 @@
    "pos": "DEF",
    "gws": {
     "17": {
-     "p": 6,
+     "p": 7,
      "c": 0,
-     "b": 0,
+     "b": 1,
      "m": 90,
      "g": 0,
      "a": 0,
@@ -4649,9 +4649,9 @@
      "prov": true
     }
    },
-   "own": 6,
+   "own": 7,
    "counted": 0,
-   "bonus": 0,
+   "bonus": 1,
    "mins": 90,
    "goals": 0,
    "assists": 0,
