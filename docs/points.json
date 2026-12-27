@@ -22,7 +22,7 @@
   "total": 1006,
   "rank": 1649278,
   "percentile": 25,
-  "managers": 11487585,
+  "managers": 11490612,
   "bench": 104,
   "hits": 0,
   "best": 99,
@@ -1038,13 +1038,13 @@
      "prov": false
     },
     "17": {
-     "p": 0,
-     "c": 0,
-     "b": 0,
-     "m": 0,
+     "p": 6,
+     "c": 6,
+     "b": 1,
+     "m": 90,
      "g": 0,
-     "a": 0,
-     "cs": 0,
+     "a": 1,
+     "cs": 1,
      "mult": 1,
      "role": "xi",
      "cap": false,
@@ -1054,14 +1054,14 @@
      "prov": true
     }
    },
-   "own": 86,
-   "counted": 90,
-   "bonus": 10,
-   "mins": 1350,
+   "own": 92,
+   "counted": 96,
+   "bonus": 11,
+   "mins": 1440,
    "goals": 7,
-   "assists": 4,
-   "cs": 0,
-   "starts": 15
+   "assists": 5,
+   "cs": 1,
+   "starts": 16
   },
   {
    "id": 346,
