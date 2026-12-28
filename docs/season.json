@@ -410,6 +410,73 @@
    "notes": [
     "Filled in from the FPL API. No written review for this gameweek."
    ]
+  },
+  {
+   "gw": 17,
+   "state": "complete",
+   "points": 60,
+   "deadline": "2026-12-26T11:00:00Z",
+   "rank": 1890708,
+   "benchPoints": 17,
+   "squadValue": 100.5,
+   "bank": 0.3,
+   "captain": "Haaland",
+   "vice": "B.Fernandes",
+   "chip": "Wildcard",
+   "transfers": [
+    {
+     "out": "Raya",
+     "in": "Tzolakis",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "Guéhi",
+     "in": "De Cuyper",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "Calafiori",
+     "in": "Silva",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "Vuskovic",
+     "in": "Ajer",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "Egan",
+     "in": "Hume",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "Rudoni",
+     "in": "Groß",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "Tavernier",
+     "in": "Wirtz",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "Evanilson",
+     "in": "Barry",
+     "state": "applied",
+     "cost": 0
+    }
+   ],
+   "headline": "60 points, +0 on the 60-point average. Overall rank 1,890,708.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
   }
  ],
  "teamName": "Babadook",

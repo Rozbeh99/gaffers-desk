@@ -1,7 +1,7 @@
 {
- "generated": "28 Dec 2026, 06:18 UTC",
- "gw": 17,
- "deadline": "2026-12-26T11:00:00Z",
+ "generated": "28 Dec 2026, 18:58 UTC",
+ "gw": 18,
+ "deadline": "2026-12-29T18:00:00Z",
  "budget": 101.1,
  "sellValue": 99.4,
  "marketValue": 100.8,
@@ -28,12 +28,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 17,
-     "opp": "FUL",
-     "ha": "A",
-     "fdr": 2
-    },
-    {
      "gw": 18,
      "opp": "TOT",
      "ha": "A",
@@ -55,6 +49,12 @@
      "gw": 21,
      "opp": "BRE",
      "ha": "A",
+     "fdr": 4
+    },
+    {
+     "gw": 22,
+     "opp": "MCI",
+     "ha": "H",
      "fdr": 4
     }
    ]
@@ -81,12 +81,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 17,
-     "opp": "AVL",
-     "ha": "A",
-     "fdr": 3
-    },
-    {
      "gw": 18,
      "opp": "HUL",
      "ha": "A",
@@ -109,6 +103,12 @@
      "opp": "TOT",
      "ha": "A",
      "fdr": 3
+    },
+    {
+     "gw": 22,
+     "opp": "CHE",
+     "ha": "H",
+     "fdr": 3
     }
    ]
   },
@@ -123,7 +123,7 @@
    "clubName": "Brighton",
    "pos": "DEF",
    "price": 5.8,
-   "sel": 56.1,
+   "sel": 56.2,
    "pts": 115,
    "ppg": 6.8,
    "starts": 17,
@@ -133,12 +133,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "FUL",
-     "ha": "A",
-     "fdr": 2
-    },
     {
      "gw": 18,
      "opp": "TOT",
@@ -161,6 +155,12 @@
      "gw": 21,
      "opp": "BRE",
      "ha": "A",
+     "fdr": 4
+    },
+    {
+     "gw": 22,
+     "opp": "MCI",
+     "ha": "H",
      "fdr": 4
     }
    ]
@@ -187,12 +187,6 @@
    "role": "xi",
    "fixtures": [
     {
-     "gw": 17,
-     "opp": "TOT",
-     "ha": "A",
-     "fdr": 3
-    },
-    {
      "gw": 18,
      "opp": "CRY",
      "ha": "A",
@@ -215,6 +209,12 @@
      "opp": "IPS",
      "ha": "H",
      "fdr": 2
+    },
+    {
+     "gw": 22,
+     "opp": "NFO",
+     "ha": "A",
+     "fdr": 3
     }
    ]
   },
@@ -229,7 +229,7 @@
    "clubName": "Man Utd",
    "pos": "MID",
    "price": 11.7,
-   "sel": 21.4,
+   "sel": 21.8,
    "pts": 92,
    "ppg": 5.8,
    "starts": 16,
@@ -239,12 +239,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "NFO",
-     "ha": "H",
-     "fdr": 2
-    },
     {
      "gw": 18,
      "opp": "SUN",
@@ -268,6 +262,12 @@
      "opp": "AVL",
      "ha": "A",
      "fdr": 3
+    },
+    {
+     "gw": 22,
+     "opp": "LIV",
+     "ha": "H",
+     "fdr": 4
     }
    ]
   },
@@ -282,7 +282,7 @@
    "clubName": "Liverpool",
    "pos": "MID",
    "price": 8.1,
-   "sel": 36.4,
+   "sel": 35.7,
    "pts": 89,
    "ppg": 5.2,
    "starts": 16,
@@ -292,12 +292,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "HUL",
-     "ha": "A",
-     "fdr": 3
-    },
     {
      "gw": 18,
      "opp": "AVL",
@@ -321,6 +315,12 @@
      "opp": "CRY",
      "ha": "H",
      "fdr": 2
+    },
+    {
+     "gw": 22,
+     "opp": "MUN",
+     "ha": "A",
+     "fdr": 3
     }
    ]
   },
@@ -335,7 +335,7 @@
    "clubName": "Newcastle",
    "pos": "MID",
    "price": 6.7,
-   "sel": 26.8,
+   "sel": 27.5,
    "pts": 100,
    "ppg": 5.9,
    "starts": 17,
@@ -345,12 +345,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "MCI",
-     "ha": "H",
-     "fdr": 4
-    },
     {
      "gw": 18,
      "opp": "NFO",
@@ -374,6 +368,12 @@
      "opp": "FUL",
      "ha": "H",
      "fdr": 2
+    },
+    {
+     "gw": 22,
+     "opp": "ARS",
+     "ha": "A",
+     "fdr": 5
     }
    ]
   },
@@ -388,7 +388,7 @@
    "clubName": "Brighton",
    "pos": "MID",
    "price": 6.4,
-   "sel": 49.9,
+   "sel": 49.6,
    "pts": 103,
    "ppg": 6.1,
    "starts": 17,
@@ -398,12 +398,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "FUL",
-     "ha": "A",
-     "fdr": 2
-    },
     {
      "gw": 18,
      "opp": "TOT",
@@ -427,6 +421,12 @@
      "opp": "BRE",
      "ha": "A",
      "fdr": 4
+    },
+    {
+     "gw": 22,
+     "opp": "MCI",
+     "ha": "H",
+     "fdr": 4
     }
    ]
   },
@@ -441,7 +441,7 @@
    "clubName": "Man City",
    "pos": "FWD",
    "price": 15.9,
-   "sel": 79.1,
+   "sel": 79.2,
    "pts": 126,
    "ppg": 7.4,
    "starts": 17,
@@ -451,12 +451,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "NEW",
-     "ha": "A",
-     "fdr": 3
-    },
     {
      "gw": 18,
      "opp": "EVE",
@@ -480,6 +474,12 @@
      "opp": "NFO",
      "ha": "H",
      "fdr": 2
+    },
+    {
+     "gw": 22,
+     "opp": "BHA",
+     "ha": "A",
+     "fdr": 4
     }
    ]
   },
@@ -494,7 +494,7 @@
    "clubName": "Everton",
    "pos": "FWD",
    "price": 5.7,
-   "sel": 10.7,
+   "sel": 10.4,
    "pts": 78,
    "ppg": 4.6,
    "starts": 17,
@@ -504,12 +504,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "SUN",
-     "ha": "H",
-     "fdr": 2
-    },
     {
      "gw": 18,
      "opp": "MCI",
@@ -533,6 +527,12 @@
      "opp": "COV",
      "ha": "A",
      "fdr": 2
+    },
+    {
+     "gw": 22,
+     "opp": "BRE",
+     "ha": "H",
+     "fdr": 3
     }
    ]
   },
@@ -547,7 +547,7 @@
    "clubName": "Leeds",
    "pos": "FWD",
    "price": 6.5,
-   "sel": 30.3,
+   "sel": 30.5,
    "pts": 85,
    "ppg": 5.0,
    "starts": 17,
@@ -557,12 +557,6 @@
    "news": "",
    "role": "xi",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "AVL",
-     "ha": "A",
-     "fdr": 3
-    },
     {
      "gw": 18,
      "opp": "HUL",
@@ -586,6 +580,12 @@
      "opp": "TOT",
      "ha": "A",
      "fdr": 3
+    },
+    {
+     "gw": 22,
+     "opp": "CHE",
+     "ha": "H",
+     "fdr": 3
     }
    ]
   },
@@ -600,7 +600,7 @@
    "clubName": "Hull City",
    "pos": "GK",
    "price": 4.7,
-   "sel": 15.1,
+   "sel": 15.3,
    "pts": 88,
    "ppg": 5.2,
    "starts": 17,
@@ -610,12 +610,6 @@
    "news": "",
    "role": "bench",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "LIV",
-     "ha": "H",
-     "fdr": 4
-    },
     {
      "gw": 18,
      "opp": "LEE",
@@ -639,6 +633,12 @@
      "opp": "ARS",
      "ha": "H",
      "fdr": 4
+    },
+    {
+     "gw": 22,
+     "opp": "IPS",
+     "ha": "A",
+     "fdr": 2
     }
    ]
   },
@@ -653,7 +653,7 @@
    "clubName": "Sunderland",
    "pos": "DEF",
    "price": 4.2,
-   "sel": 3.3,
+   "sel": 3.4,
    "pts": 67,
    "ppg": 4.2,
    "starts": 14,
@@ -663,12 +663,6 @@
    "news": "",
    "role": "bench",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "EVE",
-     "ha": "A",
-     "fdr": 3
-    },
     {
      "gw": 18,
      "opp": "MUN",
@@ -692,6 +686,12 @@
      "opp": "CHE",
      "ha": "A",
      "fdr": 4
+    },
+    {
+     "gw": 22,
+     "opp": "COV",
+     "ha": "H",
+     "fdr": 2
     }
    ]
   },
@@ -706,7 +706,7 @@
    "clubName": "Brentford",
    "pos": "DEF",
    "price": 4.8,
-   "sel": 7.7,
+   "sel": 7.9,
    "pts": 75,
    "ppg": 4.7,
    "starts": 16,
@@ -716,12 +716,6 @@
    "news": "",
    "role": "bench",
    "fixtures": [
-    {
-     "gw": 17,
-     "opp": "IPS",
-     "ha": "A",
-     "fdr": 2
-    },
     {
      "gw": 18,
      "opp": "COV",
@@ -745,6 +739,12 @@
      "opp": "BHA",
      "ha": "H",
      "fdr": 4
+    },
+    {
+     "gw": 22,
+     "opp": "EVE",
+     "ha": "A",
+     "fdr": 3
     }
    ]
   },
@@ -770,12 +770,6 @@
    "role": "bench",
    "fixtures": [
     {
-     "gw": 17,
-     "opp": "LIV",
-     "ha": "H",
-     "fdr": 4
-    },
-    {
      "gw": 18,
      "opp": "LEE",
      "ha": "H",
@@ -798,6 +792,12 @@
      "opp": "ARS",
      "ha": "H",
      "fdr": 4
+    },
+    {
+     "gw": 22,
+     "opp": "IPS",
+     "ha": "A",
+     "fdr": 2
     }
    ]
   }
