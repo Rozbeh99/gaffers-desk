@@ -16,13 +16,14 @@
   14,
   15,
   16,
-  17
+  17,
+  18
  ],
  "team": {
   "total": 1012,
   "rank": 1890708,
-  "percentile": 55,
-  "managers": 11499469,
+  "percentile": null,
+  "managers": 11503110,
   "bench": 105,
   "hits": 0,
   "best": 99,
@@ -481,6 +482,37 @@
     "best": 136,
     "prov": false,
     "rankDelta": -174993
+   },
+   {
+    "gw": 18,
+    "points": 0,
+    "gross": 0,
+    "hit": 0,
+    "transfers": 2,
+    "bench": 0,
+    "rank": 1890708,
+    "gwRank": null,
+    "value": 101.1,
+    "bank": 0.0,
+    "chip": "bboost",
+    "captain": "B.Fernandes",
+    "captainPts": 0,
+    "vice": "Haaland",
+    "deadline": "2026-12-29T18:00:00Z",
+    "moves": [
+     {
+      "out": "Wirtz",
+      "in": "Manzambi"
+     },
+     {
+      "out": "Slater",
+      "in": "Neto"
+     }
+    ],
+    "avg": 0,
+    "best": null,
+    "prov": true,
+    "rankDelta": 0
    }
   ]
  },
@@ -763,16 +795,32 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 1,
+     "c": 1,
+     "b": 0,
+     "m": 45,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": true,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
-   "own": 126,
-   "counted": 243,
+   "own": 127,
+   "counted": 244,
    "bonus": 25,
-   "mins": 1519,
+   "mins": 1564,
    "goals": 16,
    "assists": 1,
    "cs": 4,
-   "starts": 17
+   "starts": 18
   },
   {
    "id": 426,
@@ -1052,6 +1100,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 2,
+     "role": "xi",
+     "cap": true,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 92,
@@ -1341,16 +1405,32 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 6,
+     "c": 6,
+     "b": 0,
+     "m": 66,
+     "g": 1,
+     "a": 0,
+     "cs": 1,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
-   "own": 85,
-   "counted": 68,
+   "own": 91,
+   "counted": 74,
    "bonus": 14,
-   "mins": 1479,
-   "goals": 9,
+   "mins": 1545,
+   "goals": 10,
    "assists": 2,
-   "cs": 8,
-   "starts": 17
+   "cs": 9,
+   "starts": 18
   },
   {
    "id": 1,
@@ -2659,6 +2739,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 40,
@@ -3802,16 +3898,32 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 2,
+     "c": 2,
+     "b": 0,
+     "m": 83,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
-   "own": 38,
-   "counted": 17,
+   "own": 40,
+   "counted": 19,
    "bonus": 7,
-   "mins": 540,
+   "mins": 623,
    "goals": 0,
    "assists": 0,
    "cs": 4,
-   "starts": 6
+   "starts": 7
   },
   {
    "id": 175,
@@ -4168,39 +4280,6 @@
    "starts": 5
   },
   {
-   "id": 115,
-   "name": "De Cuyper",
-   "full": "Maxim De Cuyper",
-   "club": "BHA",
-   "pos": "DEF",
-   "gws": {
-    "17": {
-     "p": 10,
-     "c": 10,
-     "b": 1,
-     "m": 80,
-     "g": 0,
-     "a": 1,
-     "cs": 1,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": false
-    }
-   },
-   "own": 10,
-   "counted": 10,
-   "bonus": 1,
-   "mins": 80,
-   "goals": 0,
-   "assists": 1,
-   "cs": 1,
-   "starts": 1
-  },
-  {
    "id": 334,
    "name": "Muharemović",
    "full": "Tarik Muharemović",
@@ -4238,14 +4317,128 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 6,
+     "c": 6,
+     "b": 0,
+     "m": 80,
+     "g": 0,
+     "a": 0,
+     "cs": 1,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
-   "own": 7,
-   "counted": 7,
+   "own": 13,
+   "counted": 13,
    "bonus": 0,
-   "mins": 180,
+   "mins": 260,
    "goals": 0,
    "assists": 0,
+   "cs": 2,
+   "starts": 3
+  },
+  {
+   "id": 115,
+   "name": "De Cuyper",
+   "full": "Maxim De Cuyper",
+   "club": "BHA",
+   "pos": "DEF",
+   "gws": {
+    "17": {
+     "p": 10,
+     "c": 10,
+     "b": 1,
+     "m": 80,
+     "g": 0,
+     "a": 1,
+     "cs": 1,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": false
+    },
+    "18": {
+     "p": 2,
+     "c": 2,
+     "b": 0,
+     "m": 67,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 12,
+   "counted": 12,
+   "bonus": 1,
+   "mins": 147,
+   "goals": 0,
+   "assists": 1,
+   "cs": 1,
+   "starts": 2
+  },
+  {
+   "id": 124,
+   "name": "Groß",
+   "full": "Pascal Groß",
+   "club": "BHA",
+   "pos": "MID",
+   "gws": {
+    "17": {
+     "p": 3,
+     "c": 3,
+     "b": 0,
+     "m": 90,
+     "g": 0,
+     "a": 0,
+     "cs": 1,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": false
+    },
+    "18": {
+     "p": 5,
+     "c": 5,
+     "b": 0,
+     "m": 83,
+     "g": 0,
+     "a": 1,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 8,
+   "counted": 8,
+   "bonus": 0,
+   "mins": 173,
+   "goals": 0,
+   "assists": 1,
    "cs": 1,
    "starts": 2
   },
@@ -4494,39 +4687,6 @@
    "starts": 2
   },
   {
-   "id": 124,
-   "name": "Groß",
-   "full": "Pascal Groß",
-   "club": "BHA",
-   "pos": "MID",
-   "gws": {
-    "17": {
-     "p": 3,
-     "c": 3,
-     "b": 0,
-     "m": 90,
-     "g": 0,
-     "a": 0,
-     "cs": 1,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": false
-    }
-   },
-   "own": 3,
-   "counted": 3,
-   "bonus": 0,
-   "mins": 90,
-   "goals": 0,
-   "assists": 0,
-   "cs": 1,
-   "starts": 1
-  },
-  {
    "id": 566,
    "name": "Silva",
    "full": "António João Pereira de Albuquerque Tavares da Silva",
@@ -4548,6 +4708,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 2,
@@ -4581,6 +4757,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 2,
@@ -4647,6 +4839,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 7,
@@ -4680,6 +4888,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 5,
@@ -4922,16 +5146,32 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "18": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 80,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 4,
    "counted": 0,
    "bonus": 0,
-   "mins": 90,
+   "mins": 170,
    "goals": 0,
    "assists": 0,
    "cs": 0,
-   "starts": 1
+   "starts": 2
   },
   {
    "id": 497,
@@ -5115,6 +5355,72 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 53,
+   "name": "Manzambi",
+   "full": "Johan Manzambi",
+   "club": "AVL",
+   "pos": "MID",
+   "gws": {
+    "18": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 156,
+   "name": "Neto",
+   "full": "Pedro Lomba Neto",
+   "club": "CHE",
+   "pos": "MID",
+   "gws": {
+    "18": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 0,
