@@ -20,14 +20,14 @@
   18
  ],
  "team": {
-  "total": 1012,
-  "rank": 1890708,
-  "percentile": null,
-  "managers": 11503110,
+  "total": 1036,
+  "rank": 1678616,
+  "percentile": 15,
+  "managers": 11504333,
   "bench": 105,
   "hits": 0,
   "best": 99,
-  "avgTotal": 918,
+  "avgTotal": 933,
   "byGw": [
    {
     "gw": 1,
@@ -485,13 +485,13 @@
    },
    {
     "gw": 18,
-    "points": 0,
-    "gross": 0,
+    "points": 24,
+    "gross": 24,
     "hit": 0,
     "transfers": 2,
     "bench": 0,
-    "rank": 1890708,
-    "gwRank": null,
+    "rank": 1678616,
+    "gwRank": 1526972,
     "value": 101.1,
     "bank": 0.0,
     "chip": "bboost",
@@ -509,10 +509,10 @@
       "in": "Neto"
      }
     ],
-    "avg": 0,
-    "best": null,
+    "avg": 15,
+    "best": 75,
     "prov": true,
-    "rankDelta": 0
+    "rankDelta": 212092
    }
   ]
  },
@@ -797,13 +797,13 @@
      "prov": false
     },
     "18": {
-     "p": 1,
-     "c": 1,
+     "p": 2,
+     "c": 2,
      "b": 0,
-     "m": 45,
+     "m": 90,
      "g": 0,
      "a": 0,
-     "cs": 0,
+     "cs": 1,
      "mult": 1,
      "role": "xi",
      "cap": false,
@@ -813,13 +813,13 @@
      "prov": true
     }
    },
-   "own": 127,
-   "counted": 244,
+   "own": 128,
+   "counted": 245,
    "bonus": 25,
-   "mins": 1564,
+   "mins": 1609,
    "goals": 16,
    "assists": 1,
-   "cs": 4,
+   "cs": 5,
    "starts": 18
   },
   {
@@ -3903,7 +3903,7 @@
      "p": 2,
      "c": 2,
      "b": 0,
-     "m": 83,
+     "m": 90,
      "g": 0,
      "a": 0,
      "cs": 0,
@@ -3919,7 +3919,7 @@
    "own": 40,
    "counted": 19,
    "bonus": 7,
-   "mins": 623,
+   "mins": 630,
    "goals": 0,
    "assists": 0,
    "cs": 4,
@@ -4322,7 +4322,7 @@
      "p": 6,
      "c": 6,
      "b": 0,
-     "m": 80,
+     "m": 90,
      "g": 0,
      "a": 0,
      "cs": 1,
@@ -4338,7 +4338,7 @@
    "own": 13,
    "counted": 13,
    "bonus": 0,
-   "mins": 260,
+   "mins": 270,
    "goals": 0,
    "assists": 0,
    "cs": 2,
@@ -4420,7 +4420,7 @@
      "p": 5,
      "c": 5,
      "b": 0,
-     "m": 83,
+     "m": 90,
      "g": 0,
      "a": 1,
      "cs": 0,
@@ -4436,7 +4436,7 @@
    "own": 8,
    "counted": 8,
    "bonus": 0,
-   "mins": 173,
+   "mins": 180,
    "goals": 0,
    "assists": 1,
    "cs": 1,
@@ -4687,11 +4687,11 @@
    "starts": 2
   },
   {
-   "id": 566,
-   "name": "Silva",
-   "full": "António João Pereira de Albuquerque Tavares da Silva",
-   "club": "BOU",
-   "pos": "DEF",
+   "id": 249,
+   "name": "Barry",
+   "full": "Thierno Barry",
+   "club": "EVE",
+   "pos": "FWD",
    "gws": {
     "17": {
      "p": 2,
@@ -4710,10 +4710,10 @@
      "prov": false
     },
     "18": {
-     "p": 0,
-     "c": 0,
+     "p": 1,
+     "c": 1,
      "b": 0,
-     "m": 0,
+     "m": 11,
      "g": 0,
      "a": 0,
      "cs": 0,
@@ -4726,21 +4726,21 @@
      "prov": true
     }
    },
-   "own": 2,
-   "counted": 2,
+   "own": 3,
+   "counted": 3,
    "bonus": 0,
-   "mins": 90,
+   "mins": 101,
    "goals": 0,
    "assists": 0,
    "cs": 0,
    "starts": 1
   },
   {
-   "id": 249,
-   "name": "Barry",
-   "full": "Thierno Barry",
-   "club": "EVE",
-   "pos": "FWD",
+   "id": 566,
+   "name": "Silva",
+   "full": "António João Pereira de Albuquerque Tavares da Silva",
+   "club": "BOU",
+   "pos": "DEF",
    "gws": {
     "17": {
      "p": 2,
@@ -5151,7 +5151,7 @@
      "p": 0,
      "c": 0,
      "b": 0,
-     "m": 80,
+     "m": 90,
      "g": 0,
      "a": 0,
      "cs": 0,
@@ -5167,7 +5167,7 @@
    "own": 4,
    "counted": 0,
    "bonus": 0,
-   "mins": 170,
+   "mins": 180,
    "goals": 0,
    "assists": 0,
    "cs": 0,
