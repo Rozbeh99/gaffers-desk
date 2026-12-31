@@ -477,6 +477,37 @@
    "notes": [
     "Filled in from the FPL API. No written review for this gameweek."
    ]
+  },
+  {
+   "gw": 18,
+   "state": "complete",
+   "points": 74,
+   "deadline": "2026-12-29T18:00:00Z",
+   "rank": 1571963,
+   "benchPoints": 0,
+   "squadValue": 101.1,
+   "bank": 0.0,
+   "captain": "B.Fernandes",
+   "vice": "Haaland",
+   "chip": "Bench Boost",
+   "transfers": [
+    {
+     "out": "Wirtz",
+     "in": "Manzambi",
+     "state": "applied",
+     "cost": 0
+    },
+    {
+     "out": "Slater",
+     "in": "Neto",
+     "state": "applied",
+     "cost": 0
+    }
+   ],
+   "headline": "74 points, +18 on the 56-point average. Overall rank 1,571,963.",
+   "notes": [
+    "Filled in from the FPL API. No written review for this gameweek."
+   ]
   }
  ],
  "teamName": "Babadook",
