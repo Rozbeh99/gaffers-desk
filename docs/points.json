@@ -20,14 +20,14 @@
   18
  ],
  "team": {
-  "total": 1036,
-  "rank": 1678616,
-  "percentile": 15,
-  "managers": 11507672,
+  "total": 1090,
+  "rank": 1465345,
+  "percentile": 10,
+  "managers": 11511315,
   "bench": 105,
   "hits": 0,
   "best": 99,
-  "avgTotal": 933,
+  "avgTotal": 972,
   "byGw": [
    {
     "gw": 1,
@@ -485,18 +485,18 @@
    },
    {
     "gw": 18,
-    "points": 24,
-    "gross": 24,
+    "points": 78,
+    "gross": 78,
     "hit": 0,
     "transfers": 2,
     "bench": 0,
-    "rank": 1678616,
-    "gwRank": 1526972,
+    "rank": 1465345,
+    "gwRank": 976535,
     "value": 101.1,
     "bank": 0.0,
     "chip": "bboost",
     "captain": "B.Fernandes",
-    "captainPts": 0,
+    "captainPts": 10,
     "vice": "Haaland",
     "deadline": "2026-12-29T18:00:00Z",
     "moves": [
@@ -509,10 +509,10 @@
       "in": "Neto"
      }
     ],
-    "avg": 15,
-    "best": 75,
+    "avg": 54,
+    "best": 139,
     "prov": true,
-    "rankDelta": 212092
+    "rankDelta": 425363
    }
   ]
  },
@@ -1102,13 +1102,13 @@
      "prov": false
     },
     "18": {
-     "p": 0,
-     "c": 0,
-     "b": 0,
-     "m": 0,
-     "g": 0,
+     "p": 10,
+     "c": 20,
+     "b": 2,
+     "m": 90,
+     "g": 1,
      "a": 0,
-     "cs": 0,
+     "cs": 1,
      "mult": 2,
      "role": "xi",
      "cap": true,
@@ -1118,14 +1118,14 @@
      "prov": true
     }
    },
-   "own": 92,
-   "counted": 96,
-   "bonus": 11,
-   "mins": 1440,
-   "goals": 7,
+   "own": 102,
+   "counted": 116,
+   "bonus": 13,
+   "mins": 1530,
+   "goals": 8,
    "assists": 5,
-   "cs": 1,
-   "starts": 16
+   "cs": 2,
+   "starts": 17
   },
   {
    "id": 346,
@@ -2741,11 +2741,11 @@
      "prov": false
     },
     "18": {
-     "p": 0,
-     "c": 0,
-     "b": 0,
-     "m": 0,
-     "g": 0,
+     "p": 15,
+     "c": 15,
+     "b": 3,
+     "m": 90,
+     "g": 2,
      "a": 0,
      "cs": 0,
      "mult": 1,
@@ -2757,14 +2757,14 @@
      "prov": true
     }
    },
-   "own": 40,
-   "counted": 40,
-   "bonus": 6,
-   "mins": 429,
-   "goals": 4,
+   "own": 55,
+   "counted": 55,
+   "bonus": 9,
+   "mins": 519,
+   "goals": 6,
    "assists": 1,
    "cs": 1,
-   "starts": 5
+   "starts": 6
   },
   {
    "id": 79,
@@ -4394,6 +4394,55 @@
    "starts": 2
   },
   {
+   "id": 566,
+   "name": "Silva",
+   "full": "António João Pereira de Albuquerque Tavares da Silva",
+   "club": "BOU",
+   "pos": "DEF",
+   "gws": {
+    "17": {
+     "p": 2,
+     "c": 2,
+     "b": 0,
+     "m": 90,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": false
+    },
+    "18": {
+     "p": 9,
+     "c": 9,
+     "b": 1,
+     "m": 90,
+     "g": 0,
+     "a": 0,
+     "cs": 1,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 11,
+   "counted": 11,
+   "bonus": 1,
+   "mins": 180,
+   "goals": 0,
+   "assists": 0,
+   "cs": 1,
+   "starts": 2
+  },
+  {
    "id": 124,
    "name": "Groß",
    "full": "Pascal Groß",
@@ -4573,6 +4622,39 @@
    "starts": 2
   },
   {
+   "id": 53,
+   "name": "Manzambi",
+   "full": "Johan Manzambi",
+   "club": "AVL",
+   "pos": "MID",
+   "gws": {
+    "18": {
+     "p": 4,
+     "c": 4,
+     "b": 0,
+     "m": 80,
+     "g": 0,
+     "a": 1,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 4,
+   "counted": 4,
+   "bonus": 0,
+   "mins": 80,
+   "goals": 0,
+   "assists": 1,
+   "cs": 0,
+   "starts": 1
+  },
+  {
    "id": 423,
    "name": "Shaw",
    "full": "Luke Shaw",
@@ -4736,13 +4818,62 @@
    "starts": 1
   },
   {
-   "id": 566,
-   "name": "Silva",
-   "full": "António João Pereira de Albuquerque Tavares da Silva",
-   "club": "BOU",
+   "id": 156,
+   "name": "Neto",
+   "full": "Pedro Lomba Neto",
+   "club": "CHE",
+   "pos": "MID",
+   "gws": {
+    "18": {
+     "p": 3,
+     "c": 3,
+     "b": 0,
+     "m": 83,
+     "g": 0,
+     "a": 0,
+     "cs": 1,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 3,
+   "counted": 3,
+   "bonus": 0,
+   "mins": 83,
+   "goals": 0,
+   "assists": 0,
+   "cs": 1,
+   "starts": 1
+  },
+  {
+   "id": 87,
+   "name": "Ajer",
+   "full": "Kristoffer Ajer",
+   "club": "BRE",
    "pos": "DEF",
    "gws": {
     "17": {
+     "p": 7,
+     "c": 0,
+     "b": 1,
+     "m": 90,
+     "g": 0,
+     "a": 0,
+     "cs": 1,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": false
+    },
+    "18": {
      "p": 2,
      "c": 2,
      "b": 0,
@@ -4756,13 +4887,46 @@
      "vice": false,
      "subOn": false,
      "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 9,
+   "counted": 2,
+   "bonus": 1,
+   "mins": 180,
+   "goals": 0,
+   "assists": 0,
+   "cs": 1,
+   "starts": 2
+  },
+  {
+   "id": 534,
+   "name": "Hume",
+   "full": "Trai Hume",
+   "club": "SUN",
+   "pos": "DEF",
+   "gws": {
+    "17": {
+     "p": 5,
+     "c": 0,
+     "b": 0,
+     "m": 90,
+     "g": 0,
+     "a": 0,
+     "cs": 1,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
      "prov": false
     },
     "18": {
-     "p": 0,
-     "c": 0,
+     "p": 1,
+     "c": 1,
      "b": 0,
-     "m": 0,
+     "m": 90,
      "g": 0,
      "a": 0,
      "cs": 0,
@@ -4775,14 +4939,14 @@
      "prov": true
     }
    },
-   "own": 2,
-   "counted": 2,
+   "own": 6,
+   "counted": 1,
    "bonus": 0,
-   "mins": 90,
+   "mins": 180,
    "goals": 0,
    "assists": 0,
-   "cs": 0,
-   "starts": 1
+   "cs": 1,
+   "starts": 2
   },
   {
    "id": 366,
@@ -4816,104 +4980,6 @@
    "assists": 0,
    "cs": 0,
    "starts": 0
-  },
-  {
-   "id": 87,
-   "name": "Ajer",
-   "full": "Kristoffer Ajer",
-   "club": "BRE",
-   "pos": "DEF",
-   "gws": {
-    "17": {
-     "p": 7,
-     "c": 0,
-     "b": 1,
-     "m": 90,
-     "g": 0,
-     "a": 0,
-     "cs": 1,
-     "mult": 0,
-     "role": "bench",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": false
-    },
-    "18": {
-     "p": 0,
-     "c": 0,
-     "b": 0,
-     "m": 0,
-     "g": 0,
-     "a": 0,
-     "cs": 0,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": true
-    }
-   },
-   "own": 7,
-   "counted": 0,
-   "bonus": 1,
-   "mins": 90,
-   "goals": 0,
-   "assists": 0,
-   "cs": 1,
-   "starts": 1
-  },
-  {
-   "id": 534,
-   "name": "Hume",
-   "full": "Trai Hume",
-   "club": "SUN",
-   "pos": "DEF",
-   "gws": {
-    "17": {
-     "p": 5,
-     "c": 0,
-     "b": 0,
-     "m": 90,
-     "g": 0,
-     "a": 0,
-     "cs": 1,
-     "mult": 0,
-     "role": "bench",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": false
-    },
-    "18": {
-     "p": 0,
-     "c": 0,
-     "b": 0,
-     "m": 0,
-     "g": 0,
-     "a": 0,
-     "cs": 0,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": true
-    }
-   },
-   "own": 5,
-   "counted": 0,
-   "bonus": 0,
-   "mins": 90,
-   "goals": 0,
-   "assists": 0,
-   "cs": 1,
-   "starts": 1
   },
   {
    "id": 212,
@@ -5355,72 +5421,6 @@
      "subOn": false,
      "subOff": false,
      "prov": false
-    }
-   },
-   "own": 0,
-   "counted": 0,
-   "bonus": 0,
-   "mins": 0,
-   "goals": 0,
-   "assists": 0,
-   "cs": 0,
-   "starts": 0
-  },
-  {
-   "id": 53,
-   "name": "Manzambi",
-   "full": "Johan Manzambi",
-   "club": "AVL",
-   "pos": "MID",
-   "gws": {
-    "18": {
-     "p": 0,
-     "c": 0,
-     "b": 0,
-     "m": 0,
-     "g": 0,
-     "a": 0,
-     "cs": 0,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": true
-    }
-   },
-   "own": 0,
-   "counted": 0,
-   "bonus": 0,
-   "mins": 0,
-   "goals": 0,
-   "assists": 0,
-   "cs": 0,
-   "starts": 0
-  },
-  {
-   "id": 156,
-   "name": "Neto",
-   "full": "Pedro Lomba Neto",
-   "club": "CHE",
-   "pos": "MID",
-   "gws": {
-    "18": {
-     "p": 0,
-     "c": 0,
-     "b": 0,
-     "m": 0,
-     "g": 0,
-     "a": 0,
-     "cs": 0,
-     "mult": 1,
-     "role": "xi",
-     "cap": false,
-     "vice": false,
-     "subOn": false,
-     "subOff": false,
-     "prov": true
     }
    },
    "own": 0,
