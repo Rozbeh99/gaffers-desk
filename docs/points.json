@@ -17,17 +17,18 @@
   15,
   16,
   17,
-  18
+  18,
+  19
  ],
  "team": {
   "total": 1086,
   "rank": 1571963,
-  "percentile": 15,
-  "managers": 11522505,
-  "bench": 105,
+  "percentile": 35,
+  "managers": 11525930,
+  "bench": 107,
   "hits": 0,
   "best": 99,
-  "avgTotal": 974,
+  "avgTotal": 979,
   "byGw": [
    {
     "gw": 1,
@@ -513,6 +514,65 @@
     "best": 140,
     "prov": false,
     "rankDelta": 318745
+   },
+   {
+    "gw": 19,
+    "points": 4,
+    "gross": 4,
+    "hit": 0,
+    "transfers": 0,
+    "bench": 2,
+    "rank": 1571963,
+    "gwRank": 3788711,
+    "value": 101.7,
+    "bank": 0.0,
+    "chip": "freehit",
+    "captain": "Wirtz",
+    "captainPts": 0,
+    "vice": "Haaland",
+    "deadline": "2027-01-01T18:30:00Z",
+    "moves": [
+     {
+      "out": "Tzolakis",
+      "in": "Trafford"
+     },
+     {
+      "out": "Silva",
+      "in": "Elvedi"
+     },
+     {
+      "out": "Ajer",
+      "in": "O'Nien"
+     },
+     {
+      "out": "B.Fernandes",
+      "in": "Wirtz"
+     },
+     {
+      "out": "Barnes",
+      "in": "Szoboszlai"
+     },
+     {
+      "out": "Manzambi",
+      "in": "Ødegaard"
+     },
+     {
+      "out": "Neto",
+      "in": "Janelt"
+     },
+     {
+      "out": "Calvert-Lewin",
+      "in": "Thiago"
+     },
+     {
+      "out": "Barry",
+      "in": "Isak"
+     }
+    ],
+    "avg": 5,
+    "best": 65,
+    "prov": true,
+    "rankDelta": 0
    }
   ]
  },
@@ -811,6 +871,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": true,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 128,
@@ -3785,6 +3861,22 @@
      "subOn": false,
      "subOff": true,
      "prov": false
+    },
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 20,
@@ -3914,6 +4006,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 40,
@@ -4333,16 +4441,32 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "19": {
+     "p": 2,
+     "c": 2,
+     "b": 0,
+     "m": 90,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
-   "own": 13,
-   "counted": 13,
+   "own": 15,
+   "counted": 15,
    "bonus": 0,
-   "mins": 270,
+   "mins": 360,
    "goals": 0,
    "assists": 0,
    "cs": 2,
-   "starts": 3
+   "starts": 4
   },
   {
    "id": 115,
@@ -4382,6 +4506,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 12,
@@ -4480,6 +4620,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 8,
@@ -4900,6 +5056,39 @@
    "starts": 2
   },
   {
+   "id": 598,
+   "name": "Elvedi",
+   "full": "Nico Elvedi",
+   "club": "LEE",
+   "pos": "DEF",
+   "gws": {
+    "19": {
+     "p": 2,
+     "c": 2,
+     "b": 0,
+     "m": 90,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 2,
+   "counted": 2,
+   "bonus": 0,
+   "mins": 90,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 1
+  },
+  {
    "id": 534,
    "name": "Hume",
    "full": "Trai Hume",
@@ -4937,6 +5126,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 6,
@@ -4970,6 +5175,22 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    },
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 2,
+     "role": "xi",
+     "cap": true,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 1,
@@ -5240,6 +5461,39 @@
    "starts": 2
   },
   {
+   "id": 385,
+   "name": "Trafford",
+   "full": "James Trafford",
+   "club": "LEE",
+   "pos": "GK",
+   "gws": {
+    "19": {
+     "p": 2,
+     "c": 0,
+     "b": 0,
+     "m": 90,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 2,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 90,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 1
+  },
+  {
    "id": 497,
    "name": "Dubravka",
    "full": "Martin Dubravka",
@@ -5421,6 +5675,171 @@
      "subOn": false,
      "subOff": false,
      "prov": false
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 15,
+   "name": "Ødegaard",
+   "full": "Martin Ødegaard",
+   "club": "ARS",
+   "pos": "MID",
+   "gws": {
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 379,
+   "name": "Isak",
+   "full": "Alexander Isak",
+   "club": "LIV",
+   "pos": "FWD",
+   "gws": {
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 106,
+   "name": "Thiago",
+   "full": "Igor Thiago Nascimento Rodrigues",
+   "club": "BRE",
+   "pos": "FWD",
+   "gws": {
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 1,
+     "role": "xi",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 539,
+   "name": "O'Nien",
+   "full": "Luke O'Nien",
+   "club": "SUN",
+   "pos": "DEF",
+   "gws": {
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
+    }
+   },
+   "own": 0,
+   "counted": 0,
+   "bonus": 0,
+   "mins": 0,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "starts": 0
+  },
+  {
+   "id": 98,
+   "name": "Janelt",
+   "full": "Vitaly Janelt",
+   "club": "BRE",
+   "pos": "MID",
+   "gws": {
+    "19": {
+     "p": 0,
+     "c": 0,
+     "b": 0,
+     "m": 0,
+     "g": 0,
+     "a": 0,
+     "cs": 0,
+     "mult": 0,
+     "role": "bench",
+     "cap": false,
+     "vice": false,
+     "subOn": false,
+     "subOff": false,
+     "prov": true
     }
    },
    "own": 0,
