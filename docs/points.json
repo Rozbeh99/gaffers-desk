@@ -24,7 +24,7 @@
   "total": 1086,
   "rank": 1571963,
   "percentile": 35,
-  "managers": 11525930,
+  "managers": 11526842,
   "bench": 107,
   "hits": 0,
   "best": 99,
@@ -522,7 +522,7 @@
     "hit": 0,
     "transfers": 0,
     "bench": 2,
-    "rank": 1571963,
+    "rank": 1657220,
     "gwRank": 3788711,
     "value": 101.7,
     "bank": 0.0,
@@ -572,7 +572,7 @@
     "avg": 5,
     "best": 65,
     "prov": true,
-    "rankDelta": 0
+    "rankDelta": -85257
    }
   ]
  },
